@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "type": "rss",
+      "url": "https://www.qbitai.com/feed"
+    },
+    {
+      "id": "jiqizhixin",
+      "name": "机器之心",
+      "type": "jiqizhixin",
+      "url": "https://www.jiqizhixin.com/articles"
+    }
+  ]
+}
