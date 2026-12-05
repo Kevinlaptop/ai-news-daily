@@ -1,4 +1,5 @@
 2026-12-04/jiqizhixin-DeepSeek首次划定AI安全红线，先进模型或限制开源-2bb76f.md
+2026-12-04/jiqizhixin-LoopTitan逐层拆开爆火的Looped-MoE，参数复-7e1a12.md
 2026-12-04/jiqizhixin-Nature丨量子计算进军生命科学，如何寻找它的用武之地-643d11.md
 2026-12-04/jiqizhixin-OpenAI刚官宣原生造蛋白？实测50道造药题，GPT-6和-7d64aa.md
 2026-12-04/jiqizhixin-一核两翼：安徽脑机接口的起跑线与窗口期-106a6e.md
@@ -6,6 +7,7 @@
 2026-12-04/jiqizhixin-亚马逊云科技年度技术合作伙伴奖揭晓，Anthropic获全球-802c90.md
 2026-12-04/jiqizhixin-实测：观宇芯算最新开源仿真平台AsterMind（星鉴），如-0b10d8.md
 2026-12-04/jiqizhixin-尚未公开的密码学突破，让美国国家安全局紧急拉闸-da37ea.md
+2026-12-04/jiqizhixin-康奈尔教授劝退：2027年，多数人没必要读AI博士-55f6cb.md
 2026-12-04/jiqizhixin-把世界模型倒过来用：一段第一视角视频，6.7秒读出人的两只手-66692e.md
 2026-12-04/jiqizhixin-视线突然被挡，抓取成功率暴跌！BAVO-Bench与A-FA-833950.md
 2026-12-04/qbitai-AICon-北京-2026-开幕在即｜当-AI-开始承担工作-def8fc.md
