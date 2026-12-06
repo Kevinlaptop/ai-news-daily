@@ -1,6 +1,10 @@
 2026-12-06/jiqizhixin-28000篇论文，横跨20年！谷歌正用AI重新检验人类全部数-e216ba.md
+2026-12-06/jiqizhixin-GPT-6-Astra挑战3D视觉最强方法！16项测试赢下1-c6d60d.md
+2026-12-06/jiqizhixin-NeurIPS-2026｜在嘈杂中听清目标人声：Falcon-f118e6.md
 2026-12-06/jiqizhixin-“智聚宝山-具身启元”-2026宝山・智能机器人产业大会开幕-d80b37.md
+2026-12-06/jiqizhixin-全栈国产、模型开源、训练直播，一家央企的大模型新玩法-d2e06c.md
 2026-12-06/jiqizhixin-刚刚，OpenAI、Anthropic罕见联手官宣：未发布的-5666ea.md
+2026-12-06/jiqizhixin-删掉Linux和CUDA！纯汇编让RTX-3090「裸机」跑-d40162.md
 2026-12-06/jiqizhixin-教师、题库和数据量全不变，智能体性能为何还能多涨8.99分？-a1ef14.md
 2026-12-06/jiqizhixin-数据留得住、推理跟得上，岚明科技用模型矩阵打通企业智能-abea58.md
 2026-12-06/qbitai-MSRA全新开源Agent框架，一个bash跑赢御三家官方H-d29697.md
