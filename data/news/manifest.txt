@@ -1,3 +1,10 @@
+2026-12-06/jiqizhixin-28000篇论文，横跨20年！谷歌正用AI重新检验人类全部数-e216ba.md
+2026-12-06/jiqizhixin-“智聚宝山-具身启元”-2026宝山・智能机器人产业大会开幕-d80b37.md
+2026-12-06/jiqizhixin-刚刚，OpenAI、Anthropic罕见联手官宣：未发布的-5666ea.md
+2026-12-06/jiqizhixin-教师、题库和数据量全不变，智能体性能为何还能多涨8.99分？-a1ef14.md
+2026-12-06/jiqizhixin-数据留得住、推理跟得上，岚明科技用模型矩阵打通企业智能-abea58.md
+2026-12-06/qbitai-MSRA全新开源Agent框架，一个bash跑赢御三家官方H-d29697.md
+2026-12-06/qbitai-黄仁勋，硅谷最后的古典CEO，站在二次出局路口-71174e.md
 2026-12-05/jiqizhixin-NeurIPS-2026-Spotlight｜何恺明JiT之-f72f18.md
 2026-12-05/jiqizhixin-NeurIPS-2026｜抛弃Mask，拥抱语音Token几-85596d.md
 2026-12-05/jiqizhixin-P=BQP传言引爆全网，OpenAI科学家紧急辟谣-65e4d4.md
