@@ -1,3 +1,6 @@
+2026-12-10/jiqizhixin-一管血筛-11-种实体瘤，两滴血找微量突变：合肥科学岛液体活-216de9.md
+2026-12-10/jiqizhixin-刚融超亿元！LogicOrigin要造物理版Claude-C-edd8cc.md
+2026-12-10/jiqizhixin-首个神经网络基础模型问世！直接学习5万个模型的权重-50a84c.md
 2026-12-09/jiqizhixin-2026宝山·智能机器人产业大会成功举办，“具身智能机器人与-2e3e60.md
 2026-12-09/jiqizhixin-Agent开始说神秘语言，还会违抗人类指令！微软拉响警报-81d5a7.md
 2026-12-09/jiqizhixin-Fotor-Agent：AI驱动的「代码生视频」（Code2-5679a6.md
@@ -19,6 +22,8 @@
 2026-12-09/qbitai-中国信通院全球大模型测试结果公布-榜单前十中MiniMax--48fc2c.md
 2026-12-09/qbitai-信通院公布全球大模型评测结果，前十席位中仅MiniMax-M-e3b2ac.md
 2026-12-09/qbitai-千问创作上线HappyWan，首次生成限时免费-66268a.md
+2026-12-09/qbitai-国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！-225819.md
+2026-12-09/qbitai-抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱-40e5b3.md
 2026-12-09/qbitai-昆仑万维Skywork-AI推出全球首个全音频一体化模型Sk-be5b14.md
 2026-12-09/qbitai-暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不-4c72fd.md
 2026-12-09/qbitai-浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕-bb96d8.md
