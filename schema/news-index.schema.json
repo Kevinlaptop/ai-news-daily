@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
+  "title": "AI News Archive Index",
+  "description": "量子位 + 机器之心 的每日新闻归档索引。每篇文章对应 data/news/<日期>/ 下的一个 Markdown 文件，正文是原文，未做任何模型改写。",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "article_count", "sources", "articles"],
+  "additionalProperties": true,
+  "properties": {
+    "schema": {
+      "type": "string",
+      "description": "本文件的 JSON Schema 地址"
+    },
+    "schema_version": {
+      "type": "string",
+      "const": "1.0",
+      "description": "数据结构版本；字段不兼容变更时递增"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "索引生成时间，ISO 8601，UTC"
+    },
+    "article_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "articles 数组长度（已按 URL 去重）"
+    },
+    "date_range": {
+      "type": "object",
+      "description": "最早与最晚的归档日期",
+      "properties": {
+        "from": { "type": ["string", "null"], "description": "YYYY-MM-DD，无数据时为 null" },
+        "to": { "type": ["string", "null"], "description": "YYYY-MM-DD，无数据时为 null" }
+      }
+    },
+    "counts_by_date": {
+      "type": "object",
+      "description": "按归档日期计数，键为 YYYY-MM-DD，新日期在前",
+      "additionalProperties": { "type": "integer", "minimum": 0 }
+    },
+    "counts_by_source": {
+      "type": "object",
+      "description": "按来源 id 计数",
+      "additionalProperties": { "type": "integer", "minimum": 0 }
+    },
+    "sources": {
+      "type": "array",
+      "description": "启用的源列表（来自 sources.json）",
+      "items": {
+        "type": "object",
+        "required": ["id", "name"],
+        "properties": {
+          "id": { "type": "string", "description": "如 qbitai / jiqizhixin" },
+          "name": { "type": "string", "description": "中文显示名" },
+          "url": { "type": "string", "description": "源地址（RSS 或列表页）" }
+        }
+      }
+    },
+    "articles": {
+      "type": "array",
+      "description": "全部文章，按 published_at 降序（最新在前）",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "source_id", "source_name", "published_at", "published_date", "url", "path", "raw_url"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "文章稳定 id：原链接 SHA-1 前 12 位；跨程序 join 用这个"
+          },
+          "title": { "type": "string", "description": "标题原文" },
+          "source_id": { "type": "string", "description": "来源 id" },
+          "source_name": { "type": "string", "description": "来源中文名" },
+          "published_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "发布时间，ISO 8601，统一东八区（+08:00）"
+          },
+          "published_date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+            "description": "归档日期（东八区），等于所在文件夹名"
+          },
+          "url": { "type": "string", "format": "uri", "description": "原文链接" },
+          "path": {
+            "type": "string",
+            "description": "Markdown 文件在仓库内的相对路径，如 data/news/2026-12-12/qbitai-xxx-1a2b3c.md"
+          },
+          "raw_url": {
+            "type": "string",
+            "format": "uri",
+            "description": "可直接 GET 的 raw 地址，无需鉴权"
+          }
+        }
+      }
+    }
+  }
+}
