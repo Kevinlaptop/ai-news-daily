@@ -1,14 +1,15 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-13T13:30:28+00:00",
-  "article_count": 315,
+  "generated_at": "2026-12-14T04:15:56+00:00",
+  "article_count": 329,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-13"
+    "to": "2026-12-14"
   },
   "counts_by_date": {
-    "2026-12-13": 6,
+    "2026-12-14": 7,
+    "2026-12-13": 13,
     "2026-12-12": 16,
     "2026-12-11": 26,
     "2026-12-10": 19,
@@ -27,8 +28,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 196,
-    "qbitai": 119
+    "jiqizhixin": 203,
+    "qbitai": 126
   },
   "sources": [
     {
@@ -43,6 +44,105 @@
     }
   ],
   "articles": [
+    {
+      "id": "3376662cd1ea",
+      "title": "单卡18分钟校准27B基座，VIVID让视频理解不止多图理解",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-14T11:15:00+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-14-8",
+      "path": "data/news/2026-12-14/jiqizhixin-单卡18分钟校准27B基座，VIVID让视频理解不止多图理解-337666.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/jiqizhixin-单卡18分钟校准27B基座，VIVID让视频理解不止多图理解-337666.md"
+    },
+    {
+      "id": "ab0ecbc656d5",
+      "title": "GPT Astra为何能做好具身任务？正行创新Lento1.0系统揭示背后的接口哲学",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-14T11:06:00+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-14-7",
+      "path": "data/news/2026-12-14/jiqizhixin-GPT-Astra为何能做好具身任务？正行创新Lento1.-ab0ecb.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/jiqizhixin-GPT-Astra为何能做好具身任务？正行创新Lento1.-ab0ecb.md"
+    },
+    {
+      "id": "d496f4f8ccf4",
+      "title": "从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-14T10:58:00+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-14-6",
+      "path": "data/news/2026-12-14/jiqizhixin-从本体数据需求出发，光鉴科技发布-Nova-第一人称具身数据-d496f4.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/jiqizhixin-从本体数据需求出发，光鉴科技发布-Nova-第一人称具身数据-d496f4.md"
+    },
+    {
+      "id": "0fd9e82dc215",
+      "title": "Agentic TTPO：把General Agent的能力内化到机器人Foundation Model的新范式",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-14T10:35:00+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-14-5",
+      "path": "data/news/2026-12-14/jiqizhixin-Agentic-TTPO：把General-Agent的能力-0fd9e8.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/jiqizhixin-Agentic-TTPO：把General-Agent的能力-0fd9e8.md"
+    },
+    {
+      "id": "b422124f2fb0",
+      "title": "从算子到世界模型：驭算智能FlagOS夺冠背后的技术体系与产品版图",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-14T10:18:00+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-14-3",
+      "path": "data/news/2026-12-14/jiqizhixin-从算子到世界模型：驭算智能FlagOS夺冠背后的技术体系与产-b42212.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/jiqizhixin-从算子到世界模型：驭算智能FlagOS夺冠背后的技术体系与产-b42212.md"
+    },
+    {
+      "id": "8189b15afb90",
+      "title": "Astra成功率不足5%！人形机器人迎来全身操作「硬核大考」",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-14T00:46:00+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-14-2",
+      "path": "data/news/2026-12-14/jiqizhixin-Astra成功率不足5%！人形机器人迎来全身操作「硬核大考」-8189b1.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/jiqizhixin-Astra成功率不足5%！人形机器人迎来全身操作「硬核大考」-8189b1.md"
+    },
+    {
+      "id": "b862ffeda25f",
+      "title": "AI自己训模型、造Harness，20代进化后反超GPT和Claude！超进化发布首个工业级自进化研究系统",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-14T00:39:00+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-14",
+      "path": "data/news/2026-12-14/jiqizhixin-AI自己训模型、造Harness，20代进化后反超GPT和C-b862ff.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/jiqizhixin-AI自己训模型、造Harness，20代进化后反超GPT和C-b862ff.md"
+    },
+    {
+      "id": "ab4a661aebfb",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-13T22:40:54+08:00",
+      "published_date": "2026-12-13",
+      "url": "https://www.qbitai.com/2026/12/516918.html",
+      "path": "data/news/2026-12-13/qbitai-2026年度AI十大趋势发布｜量子位智库-ab4a66.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-13/qbitai-2026年度AI十大趋势发布｜量子位智库-ab4a66.md"
+    },
+    {
+      "id": "33305f9d3314",
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-13T22:35:32+08:00",
+      "published_date": "2026-12-13",
+      "url": "https://www.qbitai.com/2026/12/516805.html",
+      "path": "data/news/2026-12-13/qbitai-经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相-33305f.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-13/qbitai-经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相-33305f.md"
+    },
     {
       "id": "a33fb3569729",
       "title": "机器人不只是执行指令！Agentic Robotics综述拆解自主行动的四大能力",
@@ -108,6 +208,61 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-13",
       "path": "data/news/2026-12-13/jiqizhixin-刚刚，OpenAI连发12篇数学论文！82页挑战abc猜想，-62427c.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-13/jiqizhixin-刚刚，OpenAI连发12篇数学论文！82页挑战abc猜想，-62427c.md"
+    },
+    {
+      "id": "65ef49363a6e",
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-13T14:52:53+08:00",
+      "published_date": "2026-12-13",
+      "url": "https://www.qbitai.com/2026/12/516849.html",
+      "path": "data/news/2026-12-13/qbitai-采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商-65ef49.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-13/qbitai-采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商-65ef49.md"
+    },
+    {
+      "id": "1bd890979664",
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-13T14:30:06+08:00",
+      "published_date": "2026-12-13",
+      "url": "https://www.qbitai.com/2026/12/516837.html",
+      "path": "data/news/2026-12-13/qbitai-OpenAI证明π与e代数独立，只用21页-1bd890.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-13/qbitai-OpenAI证明π与e代数独立，只用21页-1bd890.md"
+    },
+    {
+      "id": "b8f90c705667",
+      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-13T12:00:17+08:00",
+      "published_date": "2026-12-13",
+      "url": "https://www.qbitai.com/2026/12/516815.html",
+      "path": "data/news/2026-12-13/qbitai-昆仑万维方汉：中国短剧正在成为全球第四大视听形态-MEET2-b8f90c.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-13/qbitai-昆仑万维方汉：中国短剧正在成为全球第四大视听形态-MEET2-b8f90c.md"
+    },
+    {
+      "id": "10f494f37ac0",
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-13T11:54:26+08:00",
+      "published_date": "2026-12-13",
+      "url": "https://www.qbitai.com/2026/12/516751.html",
+      "path": "data/news/2026-12-13/qbitai-仅145页论文！黎曼猜想被OpenAI用全新方法证明-10f494.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-13/qbitai-仅145页论文！黎曼猜想被OpenAI用全新方法证明-10f494.md"
+    },
+    {
+      "id": "0c4ee0a0049a",
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-13T11:52:06+08:00",
+      "published_date": "2026-12-13",
+      "url": "https://www.qbitai.com/2026/12/516739.html",
+      "path": "data/news/2026-12-13/qbitai-GPT-6.3-Astra发布！打通原生音视频，24小时持续-0c4ee0.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-13/qbitai-GPT-6.3-Astra发布！打通原生音视频，24小时持续-0c4ee0.md"
     },
     {
       "id": "f3270fd1e678",

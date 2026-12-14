@@ -1,3 +1,17 @@
+2026-12-14/jiqizhixin-单卡18分钟校准27B基座，VIVID让视频理解不止多图理解-337666.md
+2026-12-14/jiqizhixin-从算子到世界模型：驭算智能FlagOS夺冠背后的技术体系与产-b42212.md
+2026-12-14/jiqizhixin-从本体数据需求出发，光鉴科技发布-Nova-第一人称具身数据-d496f4.md
+2026-12-14/jiqizhixin-GPT-Astra为何能做好具身任务？正行创新Lento1.-ab0ecb.md
+2026-12-14/jiqizhixin-Astra成功率不足5%！人形机器人迎来全身操作「硬核大考」-8189b1.md
+2026-12-14/jiqizhixin-Agentic-TTPO：把General-Agent的能力-0fd9e8.md
+2026-12-14/jiqizhixin-AI自己训模型、造Harness，20代进化后反超GPT和C-b862ff.md
+2026-12-13/qbitai-采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商-65ef49.md
+2026-12-13/qbitai-经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相-33305f.md
+2026-12-13/qbitai-昆仑万维方汉：中国短剧正在成为全球第四大视听形态-MEET2-b8f90c.md
+2026-12-13/qbitai-仅145页论文！黎曼猜想被OpenAI用全新方法证明-10f494.md
+2026-12-13/qbitai-OpenAI证明π与e代数独立，只用21页-1bd890.md
+2026-12-13/qbitai-GPT-6.3-Astra发布！打通原生音视频，24小时持续-0c4ee0.md
+2026-12-13/qbitai-2026年度AI十大趋势发布｜量子位智库-ab4a66.md
 2026-12-13/jiqizhixin-迈向机器意识：多模态AI中，也有一个「类意识全局工作空间」？-0dea50.md
 2026-12-13/jiqizhixin-机器人不只是执行指令！Agentic-Robotics综述拆-a33fb3.md
 2026-12-13/jiqizhixin-显存不够，SSD来凑！古早RTX-3090硬跑DeepSee-b826df.md
