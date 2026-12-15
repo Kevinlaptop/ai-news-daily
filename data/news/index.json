@@ -1,14 +1,15 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T04:15:56+00:00",
-  "article_count": 329,
+  "generated_at": "2026-12-15T10:41:35+00:00",
+  "article_count": 359,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-14"
+    "to": "2026-12-15"
   },
   "counts_by_date": {
-    "2026-12-14": 7,
+    "2026-12-15": 18,
+    "2026-12-14": 19,
     "2026-12-13": 13,
     "2026-12-12": 16,
     "2026-12-11": 26,
@@ -28,8 +29,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 203,
-    "qbitai": 126
+    "jiqizhixin": 223,
+    "qbitai": 136
   },
   "sources": [
     {
@@ -44,6 +45,336 @@
     }
   ],
   "articles": [
+    {
+      "id": "4d007267583f",
+      "title": "Nature Machine Intelligence｜机器创造力的极限：回应图灵与洛夫莱斯之问，多智能体交互难逃「语义坍缩」",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T17:55:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-18",
+      "path": "data/news/2026-12-15/jiqizhixin-Nature-Machine-Intelligence｜机器-4d0072.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-Nature-Machine-Intelligence｜机器-4d0072.md"
+    },
+    {
+      "id": "159465e08f67",
+      "title": "工作5小时，人工接管不到5分钟，行元智能如何让机器人「在工作中学习」？",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T17:49:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-17",
+      "path": "data/news/2026-12-15/jiqizhixin-工作5小时，人工接管不到5分钟，行元智能如何让机器人「在工作-159465.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-工作5小时，人工接管不到5分钟，行元智能如何让机器人「在工作-159465.md"
+    },
+    {
+      "id": "9b633cca9f93",
+      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T17:43:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-16",
+      "path": "data/news/2026-12-15/jiqizhixin-阿里发布世界模型HappyOyster-1.5：新增实时文本-9b633c.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-阿里发布世界模型HappyOyster-1.5：新增实时文本-9b633c.md"
+    },
+    {
+      "id": "d57aeab6cb08",
+      "title": "爱诗科技发布新一代旗舰视频模型PixVerse V7，登顶Artificial Analysis双榜",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T17:03:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-15",
+      "path": "data/news/2026-12-15/jiqizhixin-爱诗科技发布新一代旗舰视频模型PixVerse-V7，登顶A-d57aea.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-爱诗科技发布新一代旗舰视频模型PixVerse-V7，登顶A-d57aea.md"
+    },
+    {
+      "id": "e09b38acacc4",
+      "title": "蚂蚁灵光App入选QuestMobile年度报告，周活跃用户规模跻身行业前十",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T16:46:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-14",
+      "path": "data/news/2026-12-15/jiqizhixin-蚂蚁灵光App入选QuestMobile年度报告，周活跃用户-e09b38.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-蚂蚁灵光App入选QuestMobile年度报告，周活跃用户-e09b38.md"
+    },
+    {
+      "id": "ab80e6451c97",
+      "title": "阿卡夏推出叽哩AI、白泽AI双产品矩阵，重构口播视频AI生产全链路",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T16:19:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-13",
+      "path": "data/news/2026-12-15/jiqizhixin-阿卡夏推出叽哩AI、白泽AI双产品矩阵，重构口播视频AI生产-ab80e6.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-阿卡夏推出叽哩AI、白泽AI双产品矩阵，重构口播视频AI生产-ab80e6.md"
+    },
+    {
+      "id": "3b069e0e82c8",
+      "title": "阿里开源QwenPaw-Data 2.0：SQL跑通之后，企业数据分析的大幕才刚刚拉开",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T15:22:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-12",
+      "path": "data/news/2026-12-15/jiqizhixin-阿里开源QwenPaw-Data-2.0：SQL跑通之后，企-3b069e.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-阿里开源QwenPaw-Data-2.0：SQL跑通之后，企-3b069e.md"
+    },
+    {
+      "id": "07ac063eea10",
+      "title": "院士、前沿学者、产业先锋同台！2027跟着AI一起进化",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T15:16:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-11",
+      "path": "data/news/2026-12-15/jiqizhixin-院士、前沿学者、产业先锋同台！2027跟着AI一起进化-07ac06.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-院士、前沿学者、产业先锋同台！2027跟着AI一起进化-07ac06.md"
+    },
+    {
+      "id": "28524d02a0f6",
+      "title": "蛋白质序列不必严格配对？AlphaFold 3重审蛋白质复合物预测",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T12:47:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-10",
+      "path": "data/news/2026-12-15/jiqizhixin-蛋白质序列不必严格配对？AlphaFold-3重审蛋白质复合-28524d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-蛋白质序列不必严格配对？AlphaFold-3重审蛋白质复合-28524d.md"
+    },
+    {
+      "id": "cf5d7a433fbc",
+      "title": "数字对上≠真复现！Google提出ReproBridge重塑论文复现评测",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T12:39:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-9",
+      "path": "data/news/2026-12-15/jiqizhixin-数字对上≠真复现！Google提出ReproBridge重塑-cf5d7a.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-数字对上≠真复现！Google提出ReproBridge重塑-cf5d7a.md"
+    },
+    {
+      "id": "e395f457d4b0",
+      "title": "当5个AI在没有人类的互联网中醒来...",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T12:26:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-8",
+      "path": "data/news/2026-12-15/jiqizhixin-当5个AI在没有人类的互联网中醒来...-e395f4.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-当5个AI在没有人类的互联网中醒来...-e395f4.md"
+    },
+    {
+      "id": "870e5507f9cf",
+      "title": "单请求输出 1300 Token/s，清程极智首发华为昇腾 950 + DeepSeek 超高速推理方案",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T12:20:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-7",
+      "path": "data/news/2026-12-15/jiqizhixin-单请求输出-1300-Token-s，清程极智首发华为昇腾--870e55.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-单请求输出-1300-Token-s，清程极智首发华为昇腾--870e55.md"
+    },
+    {
+      "id": "d97dd408dcc6",
+      "title": "飞阔科技具身智能后市场发展论坛圆满举行",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T12:00:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-6",
+      "path": "data/news/2026-12-15/jiqizhixin-飞阔科技具身智能后市场发展论坛圆满举行-d97dd4.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-飞阔科技具身智能后市场发展论坛圆满举行-d97dd4.md"
+    },
+    {
+      "id": "2c90c7348910",
+      "title": "赛力斯发布物理AI品牌AIROB： 让智能以更多形态与人同行",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T11:50:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-5",
+      "path": "data/news/2026-12-15/jiqizhixin-赛力斯发布物理AI品牌AIROB：-让智能以更多形态与人同行-2c90c7.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-赛力斯发布物理AI品牌AIROB：-让智能以更多形态与人同行-2c90c7.md"
+    },
+    {
+      "id": "d3ddece72f52",
+      "title": "Skill的进阶用法！SKILLER让9B小模型在单Skill任务上超过Opus",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T10:39:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-4",
+      "path": "data/news/2026-12-15/jiqizhixin-Skill的进阶用法！SKILLER让9B小模型在单Skil-d3ddec.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-Skill的进阶用法！SKILLER让9B小模型在单Skil-d3ddec.md"
+    },
+    {
+      "id": "10557a6f65bb",
+      "title": "光象科技推出物理原生策略 GenPA：一定要先预测未来画面？以物理感知激发图像生成模型的控制潜能",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T10:34:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-3",
+      "path": "data/news/2026-12-15/jiqizhixin-光象科技推出物理原生策略-GenPA：一定要先预测未来画面？-10557a.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-光象科技推出物理原生策略-GenPA：一定要先预测未来画面？-10557a.md"
+    },
+    {
+      "id": "e5f3450a6cb7",
+      "title": "刚刚，OpenAI Skydive颠覆AI操控电脑！随时叫停，速度狂飙26倍",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T10:26:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15-2",
+      "path": "data/news/2026-12-15/jiqizhixin-刚刚，OpenAI-Skydive颠覆AI操控电脑！随时叫停-e5f345.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-刚刚，OpenAI-Skydive颠覆AI操控电脑！随时叫停-e5f345.md"
+    },
+    {
+      "id": "9b6258838f5e",
+      "title": "给舌头拍个照，10 秒生成健康报告！央视关注合肥「AI 中医」",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-15T10:17:00+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-15",
+      "path": "data/news/2026-12-15/jiqizhixin-给舌头拍个照，10-秒生成健康报告！央视关注合肥「AI-中医-9b6258.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-给舌头拍个照，10-秒生成健康报告！央视关注合肥「AI-中医-9b6258.md"
+    },
+    {
+      "id": "15fac7376d6b",
+      "title": "换一波Agent经验就清零？UIUC等发布Relic，给多智能体团队立「规矩」",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-14T18:33:00+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-14-20",
+      "path": "data/news/2026-12-14/jiqizhixin-换一波Agent经验就清零？UIUC等发布Relic，给多智-15fac7.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/jiqizhixin-换一波Agent经验就清零？UIUC等发布Relic，给多智-15fac7.md"
+    },
+    {
+      "id": "cfb6fb1d89fb",
+      "title": "周末刷屏的GPT-6.3 Astra ，原来这么离谱",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-14T18:27:00+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-14-19",
+      "path": "data/news/2026-12-14/jiqizhixin-周末刷屏的GPT-6.3-Astra-，原来这么离谱-cfb6fb.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/jiqizhixin-周末刷屏的GPT-6.3-Astra-，原来这么离谱-cfb6fb.md"
+    },
+    {
+      "id": "11dd55c50593",
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-14T16:29:25+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.qbitai.com/2026/12/517230.html",
+      "path": "data/news/2026-12-14/qbitai-2万+大学生涌入CANN开源社区搞开发-11dd55.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/qbitai-2万+大学生涌入CANN开源社区搞开发-11dd55.md"
+    },
+    {
+      "id": "4ba7dcad9a36",
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-14T15:38:20+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.qbitai.com/2026/12/517224.html",
+      "path": "data/news/2026-12-14/qbitai-00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二-4ba7dc.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/qbitai-00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二-4ba7dc.md"
+    },
+    {
+      "id": "69ddf4feaed9",
+      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-14T15:28:29+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.qbitai.com/2026/12/517194.html",
+      "path": "data/news/2026-12-14/qbitai-蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027-69ddf4.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/qbitai-蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027-69ddf4.md"
+    },
+    {
+      "id": "52a6a55f3e7f",
+      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-14T15:27:50+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.qbitai.com/2026/12/517193.html",
+      "path": "data/news/2026-12-14/qbitai-百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座-52a6a5.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/qbitai-百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座-52a6a5.md"
+    },
+    {
+      "id": "11aceda92bae",
+      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-14T15:20:58+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.qbitai.com/2026/12/517161.html",
+      "path": "data/news/2026-12-14/qbitai-全球最小量产全彩光引擎仅-0.15-cm³，雷鸟创新发布第四-11aced.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/qbitai-全球最小量产全彩光引擎仅-0.15-cm³，雷鸟创新发布第四-11aced.md"
+    },
+    {
+      "id": "cc5dbc318dcc",
+      "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-14T15:10:12+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.qbitai.com/2026/12/517135.html",
+      "path": "data/news/2026-12-14/qbitai-RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优-cc5dbc.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/qbitai-RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优-cc5dbc.md"
+    },
+    {
+      "id": "c0fa7d4919a2",
+      "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-14T14:40:07+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.qbitai.com/2026/12/517110.html",
+      "path": "data/news/2026-12-14/qbitai-刚刚，TRAE上线Agent-Team：打工人的三省六部-c0fa7d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/qbitai-刚刚，TRAE上线Agent-Team：打工人的三省六部-c0fa7d.md"
+    },
+    {
+      "id": "c51b35ee98f3",
+      "title": "华为托举，玛莎拉蒂借“尊界”重新豪华",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-14T14:10:51+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.qbitai.com/2026/12/517059.html",
+      "path": "data/news/2026-12-14/qbitai-华为托举，玛莎拉蒂借“尊界”重新豪华-c51b35.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/qbitai-华为托举，玛莎拉蒂借“尊界”重新豪华-c51b35.md"
+    },
+    {
+      "id": "0eb8aa2a1fdf",
+      "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-14T12:51:49+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.qbitai.com/2026/12/517036.html",
+      "path": "data/news/2026-12-14/qbitai-网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未-0eb8aa.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/qbitai-网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未-0eb8aa.md"
+    },
+    {
+      "id": "e1e4d90136ed",
+      "title": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-14T12:36:32+08:00",
+      "published_date": "2026-12-14",
+      "url": "https://www.qbitai.com/2026/12/517024.html",
+      "path": "data/news/2026-12-14/qbitai-即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待-e1e4d9.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-14/qbitai-即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待-e1e4d9.md"
+    },
     {
       "id": "3376662cd1ea",
       "title": "单卡18分钟校准27B基座，VIVID让视频理解不止多图理解",
