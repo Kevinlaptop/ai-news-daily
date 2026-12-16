@@ -1,14 +1,15 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T10:41:35+00:00",
-  "article_count": 359,
+  "generated_at": "2026-12-16T06:25:17+00:00",
+  "article_count": 372,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
   },
   "counts_by_date": {
-    "2026-12-15": 18,
+    "2026-12-16": 3,
+    "2026-12-15": 28,
     "2026-12-14": 19,
     "2026-12-13": 13,
     "2026-12-12": 16,
@@ -29,8 +30,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 223,
-    "qbitai": 136
+    "jiqizhixin": 226,
+    "qbitai": 146
   },
   "sources": [
     {
@@ -45,6 +46,72 @@
     }
   ],
   "articles": [
+    {
+      "id": "71ea4540cf19",
+      "title": "泰国首台「离子阱量子计算机」，计划 2027 年落地：由合肥企业研发",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-16T10:46:00+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-3",
+      "path": "data/news/2026-12-16/jiqizhixin-泰国首台「离子阱量子计算机」，计划-2027-年落地：由合肥-71ea45.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/jiqizhixin-泰国首台「离子阱量子计算机」，计划-2027-年落地：由合肥-71ea45.md"
+    },
+    {
+      "id": "7ff88df98266",
+      "title": "Agent上下文不用每次重读了！ATTUNER直读现成Skill与记忆KV Cache",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-16T10:33:00+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-2",
+      "path": "data/news/2026-12-16/jiqizhixin-Agent上下文不用每次重读了！ATTUNER直读现成Ski-7ff88d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/jiqizhixin-Agent上下文不用每次重读了！ATTUNER直读现成Ski-7ff88d.md"
+    },
+    {
+      "id": "dcec75f1aebc",
+      "title": "AI加速推动的后量子密码时代：一场等不到「枪响」的赛跑",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-16T10:26:00+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16",
+      "path": "data/news/2026-12-16/jiqizhixin-AI加速推动的后量子密码时代：一场等不到「枪响」的赛跑-dcec75.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/jiqizhixin-AI加速推动的后量子密码时代：一场等不到「枪响」的赛跑-dcec75.md"
+    },
+    {
+      "id": "4003730d8f91",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-15T21:06:02+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "path": "data/news/2026-12-15/qbitai-国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！-400373.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/qbitai-国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！-400373.md"
+    },
+    {
+      "id": "4a688ecfa686",
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-15T19:05:05+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.qbitai.com/2026/12/517395.html",
+      "path": "data/news/2026-12-15/qbitai-物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头-4a688e.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/qbitai-物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头-4a688e.md"
+    },
+    {
+      "id": "daf3681d2e58",
+      "title": "国产超节点，“旗舰”来了！",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-15T18:59:50+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.qbitai.com/2026/12/517388.html",
+      "path": "data/news/2026-12-15/qbitai-国产超节点，“旗舰”来了！-daf368.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/qbitai-国产超节点，“旗舰”来了！-daf368.md"
+    },
     {
       "id": "4d007267583f",
       "title": "Nature Machine Intelligence｜机器创造力的极限：回应图灵与洛夫莱斯之问，多智能体交互难逃「语义坍缩」",
@@ -79,6 +146,17 @@
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-阿里发布世界模型HappyOyster-1.5：新增实时文本-9b633c.md"
     },
     {
+      "id": "50f353ef4be5",
+      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-15T17:41:45+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.qbitai.com/2026/12/517377.html",
+      "path": "data/news/2026-12-15/qbitai-阿里发布世界模型HappyOyster-1.5：新增实时文本-50f353.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/qbitai-阿里发布世界模型HappyOyster-1.5：新增实时文本-50f353.md"
+    },
+    {
       "id": "d57aeab6cb08",
       "title": "爱诗科技发布新一代旗舰视频模型PixVerse V7，登顶Artificial Analysis双榜",
       "source_id": "jiqizhixin",
@@ -88,6 +166,17 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-15-15",
       "path": "data/news/2026-12-15/jiqizhixin-爱诗科技发布新一代旗舰视频模型PixVerse-V7，登顶A-d57aea.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-爱诗科技发布新一代旗舰视频模型PixVerse-V7，登顶A-d57aea.md"
+    },
+    {
+      "id": "43b4ec8eb046",
+      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-15T16:49:21+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.qbitai.com/2026/12/517350.html",
+      "path": "data/news/2026-12-15/qbitai-倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了-43b4ec.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/qbitai-倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了-43b4ec.md"
     },
     {
       "id": "e09b38acacc4",
@@ -101,6 +190,17 @@
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-蚂蚁灵光App入选QuestMobile年度报告，周活跃用户-e09b38.md"
     },
     {
+      "id": "09910f55c7f5",
+      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-15T16:30:13+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.qbitai.com/2026/12/517336.html",
+      "path": "data/news/2026-12-15/qbitai-正行创新开源Lento-1.0，真机端到端闭环决策比GPT--09910f.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/qbitai-正行创新开源Lento-1.0，真机端到端闭环决策比GPT--09910f.md"
+    },
+    {
       "id": "ab80e6451c97",
       "title": "阿卡夏推出叽哩AI、白泽AI双产品矩阵，重构口播视频AI生产全链路",
       "source_id": "jiqizhixin",
@@ -110,6 +210,17 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-15-13",
       "path": "data/news/2026-12-15/jiqizhixin-阿卡夏推出叽哩AI、白泽AI双产品矩阵，重构口播视频AI生产-ab80e6.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-阿卡夏推出叽哩AI、白泽AI双产品矩阵，重构口播视频AI生产-ab80e6.md"
+    },
+    {
+      "id": "c8a243d85509",
+      "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-15T15:36:40+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.qbitai.com/2026/12/517316.html",
+      "path": "data/news/2026-12-15/qbitai-成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠-c8a243.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/qbitai-成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠-c8a243.md"
     },
     {
       "id": "3b069e0e82c8",
@@ -132,6 +243,17 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-15-11",
       "path": "data/news/2026-12-15/jiqizhixin-院士、前沿学者、产业先锋同台！2027跟着AI一起进化-07ac06.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-院士、前沿学者、产业先锋同台！2027跟着AI一起进化-07ac06.md"
+    },
+    {
+      "id": "fbccf9875331",
+      "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-15T13:58:57+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.qbitai.com/2026/12/517305.html",
+      "path": "data/news/2026-12-15/qbitai-从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案-fbccf9.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/qbitai-从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案-fbccf9.md"
     },
     {
       "id": "28524d02a0f6",
@@ -176,6 +298,17 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-15-7",
       "path": "data/news/2026-12-15/jiqizhixin-单请求输出-1300-Token-s，清程极智首发华为昇腾--870e55.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-单请求输出-1300-Token-s，清程极智首发华为昇腾--870e55.md"
+    },
+    {
+      "id": "ebb6fbfe2436",
+      "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-15T12:17:01+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.qbitai.com/2026/12/517293.html",
+      "path": "data/news/2026-12-15/qbitai-AI-Coding新基准！清华、北大、同济、UNSW、厦大、-ebb6fb.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/qbitai-AI-Coding新基准！清华、北大、同济、UNSW、厦大、-ebb6fb.md"
     },
     {
       "id": "d97dd408dcc6",
@@ -242,6 +375,17 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-15",
       "path": "data/news/2026-12-15/jiqizhixin-给舌头拍个照，10-秒生成健康报告！央视关注合肥「AI-中医-9b6258.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/jiqizhixin-给舌头拍个照，10-秒生成健康报告！央视关注合肥「AI-中医-9b6258.md"
+    },
+    {
+      "id": "f11e165b32e8",
+      "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-15T09:58:15+08:00",
+      "published_date": "2026-12-15",
+      "url": "https://www.qbitai.com/2026/12/517263.html",
+      "path": "data/news/2026-12-15/qbitai-AI视频年终战可灵扔了个王炸！一个Preview干到SOTA-f11e16.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-15/qbitai-AI视频年终战可灵扔了个王炸！一个Preview干到SOTA-f11e16.md"
     },
     {
       "id": "15fac7376d6b",
