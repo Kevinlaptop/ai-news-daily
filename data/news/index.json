@@ -1,14 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T06:25:17+00:00",
-  "article_count": 372,
+  "generated_at": "2026-12-16T21:36:14+00:00",
+  "article_count": 389,
   "date_range": {
     "from": "2026-11-27",
     "to": "2026-12-16"
   },
   "counts_by_date": {
-    "2026-12-16": 3,
+    "2026-12-16": 20,
     "2026-12-15": 28,
     "2026-12-14": 19,
     "2026-12-13": 13,
@@ -30,8 +30,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 226,
-    "qbitai": 146
+    "jiqizhixin": 235,
+    "qbitai": 154
   },
   "sources": [
     {
@@ -46,6 +46,160 @@
     }
   ],
   "articles": [
+    {
+      "id": "b1cb6abdb00f",
+      "title": "用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率降近七成",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-16T22:11:00+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-12",
+      "path": "data/news/2026-12-16/jiqizhixin-用隐状态给自己「看病」：EvoReasoner靠PCA几何孵-b1cb6a.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/jiqizhixin-用隐状态给自己「看病」：EvoReasoner靠PCA几何孵-b1cb6a.md"
+    },
+    {
+      "id": "5e1eef91ce39",
+      "title": "Anthropic内部曝光：5300名员工，4.3万个Agent，AI工作时长暴增500倍",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-16T22:00:00+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-11",
+      "path": "data/news/2026-12-16/jiqizhixin-Anthropic内部曝光：5300名员工，4.3万个Age-5e1eef.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/jiqizhixin-Anthropic内部曝光：5300名员工，4.3万个Age-5e1eef.md"
+    },
+    {
+      "id": "eba21071f70a",
+      "title": "火山引擎亮出Managed Agents！一个API搞定Agent托管",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-16T21:55:00+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-10",
+      "path": "data/news/2026-12-16/jiqizhixin-火山引擎亮出Managed-Agents！一个API搞定Ag-eba210.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/jiqizhixin-火山引擎亮出Managed-Agents！一个API搞定Ag-eba210.md"
+    },
+    {
+      "id": "5a63369f1e55",
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-16T18:43:47+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.qbitai.com/2026/12/517567.html",
+      "path": "data/news/2026-12-16/qbitai-李连杰，已经在用Seedance-2.6了！-5a6336.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/qbitai-李连杰，已经在用Seedance-2.6了！-5a6336.md"
+    },
+    {
+      "id": "8e5e5fdfd5ad",
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-16T18:42:32+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.qbitai.com/2026/12/517585.html",
+      "path": "data/news/2026-12-16/qbitai-花钱实测完谷歌Nano-Banana-3拆图层：抱歉，这次还-8e5e5f.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/qbitai-花钱实测完谷歌Nano-Banana-3拆图层：抱歉，这次还-8e5e5f.md"
+    },
+    {
+      "id": "f67be3f74827",
+      "title": "AI证得出，人读得懂：UCLA把7万行黎曼猜想Lean证明压缩成「人的数学」",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-16T18:10:00+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-9",
+      "path": "data/news/2026-12-16/jiqizhixin-AI证得出，人读得懂：UCLA把7万行黎曼猜想Lean证明压-f67be3.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/jiqizhixin-AI证得出，人读得懂：UCLA把7万行黎曼猜想Lean证明压-f67be3.md"
+    },
+    {
+      "id": "bd6ad4d3afbf",
+      "title": "AI助手也有30天试用期？它能「转正」吗？",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-16T18:02:00+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-8",
+      "path": "data/news/2026-12-16/jiqizhixin-AI助手也有30天试用期？它能「转正」吗？-bd6ad4.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/jiqizhixin-AI助手也有30天试用期？它能「转正」吗？-bd6ad4.md"
+    },
+    {
+      "id": "acd62dc992a1",
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-16T17:43:28+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.qbitai.com/2026/12/517538.html",
+      "path": "data/news/2026-12-16/qbitai-百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA-acd62d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/qbitai-百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA-acd62d.md"
+    },
+    {
+      "id": "aa784709c389",
+      "title": "谷歌Gemini 4科研新进展：解决量子难题、加速科学模拟、优化蛋白质预测",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-16T16:51:00+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-7",
+      "path": "data/news/2026-12-16/jiqizhixin-谷歌Gemini-4科研新进展：解决量子难题、加速科学模拟、-aa7847.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/jiqizhixin-谷歌Gemini-4科研新进展：解决量子难题、加速科学模拟、-aa7847.md"
+    },
+    {
+      "id": "ed0c767e01fe",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-16T15:33:27+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.qbitai.com/2026/12/517531.html",
+      "path": "data/news/2026-12-16/qbitai-AI迈向持续在线，模思智能发布MOSS-Live-1.1-ed0c76.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/qbitai-AI迈向持续在线，模思智能发布MOSS-Live-1.1-ed0c76.md"
+    },
+    {
+      "id": "1f6938fe0d0f",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-16T15:17:20+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.qbitai.com/2026/12/517527.html",
+      "path": "data/news/2026-12-16/qbitai-华为云携手任意门、元汐发布多场景交互AI硬件解决方案-1f6938.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/qbitai-华为云携手任意门、元汐发布多场景交互AI硬件解决方案-1f6938.md"
+    },
+    {
+      "id": "0f26fc85a278",
+      "title": "火山引擎发布豆包座舱助手双擎版，与AIVA联合首发AI座舱新体验",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-16T15:10:00+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-6",
+      "path": "data/news/2026-12-16/jiqizhixin-火山引擎发布豆包座舱助手双擎版，与AIVA联合首发AI座舱新-0f26fc.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/jiqizhixin-火山引擎发布豆包座舱助手双擎版，与AIVA联合首发AI座舱新-0f26fc.md"
+    },
+    {
+      "id": "c97eea712e9e",
+      "title": "Agentic Robot时代来了？二十余家机构联合提出OpenSauce，打造机器人技能版Hugging Face",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-16T14:54:00+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-5",
+      "path": "data/news/2026-12-16/jiqizhixin-Agentic-Robot时代来了？二十余家机构联合提出Op-c97eea.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/jiqizhixin-Agentic-Robot时代来了？二十余家机构联合提出Op-c97eea.md"
+    },
+    {
+      "id": "f0748ac0169a",
+      "title": "炸场的Skydive，两位中国学生三年前就想到了？还有个加入了OpenAI",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-16T14:42:00+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-16-4",
+      "path": "data/news/2026-12-16/jiqizhixin-炸场的Skydive，两位中国学生三年前就想到了？还有个加入-f0748a.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/jiqizhixin-炸场的Skydive，两位中国学生三年前就想到了？还有个加入-f0748a.md"
+    },
     {
       "id": "71ea4540cf19",
       "title": "泰国首台「离子阱量子计算机」，计划 2027 年落地：由合肥企业研发",
@@ -78,6 +232,39 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-16",
       "path": "data/news/2026-12-16/jiqizhixin-AI加速推动的后量子密码时代：一场等不到「枪响」的赛跑-dcec75.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/jiqizhixin-AI加速推动的后量子密码时代：一场等不到「枪响」的赛跑-dcec75.md"
+    },
+    {
+      "id": "0d594a80eba8",
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-16T09:45:06+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.qbitai.com/2026/12/517519.html",
+      "path": "data/news/2026-12-16/qbitai-OpenAI-Skydive刚发就被逆向！GitHub光速6-0d594a.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/qbitai-OpenAI-Skydive刚发就被逆向！GitHub光速6-0d594a.md"
+    },
+    {
+      "id": "5f77e90727d0",
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-16T09:18:27+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.qbitai.com/2026/12/517511.html",
+      "path": "data/news/2026-12-16/qbitai-刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发-5f77e9.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/qbitai-刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发-5f77e9.md"
+    },
+    {
+      "id": "24f8da0b746e",
+      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-16T08:30:35+08:00",
+      "published_date": "2026-12-16",
+      "url": "https://www.qbitai.com/2026/12/517503.html",
+      "path": "data/news/2026-12-16/qbitai-别再死磕参数规模了！FaceMind钱金阳：大模型Scali-24f8da.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-16/qbitai-别再死磕参数规模了！FaceMind钱金阳：大模型Scali-24f8da.md"
     },
     {
       "id": "4003730d8f91",
