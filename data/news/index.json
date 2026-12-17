@@ -1,14 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T06:59:04+00:00",
-  "article_count": 396,
+  "generated_at": "2026-12-17T18:16:15+00:00",
+  "article_count": 404,
   "date_range": {
     "from": "2026-11-27",
     "to": "2026-12-17"
   },
   "counts_by_date": {
-    "2026-12-17": 7,
+    "2026-12-17": 15,
     "2026-12-16": 20,
     "2026-12-15": 28,
     "2026-12-14": 19,
@@ -31,7 +31,7 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 242,
+    "jiqizhixin": 250,
     "qbitai": 154
   },
   "sources": [
@@ -47,6 +47,94 @@
     }
   ],
   "articles": [
+    {
+      "id": "9d575eccaab1",
+      "title": "强化学习学到的知识，真的只存在于模型权重中吗？CMU新研究给出答案",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-17T20:06:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-14",
+      "path": "data/news/2026-12-17/jiqizhixin-强化学习学到的知识，真的只存在于模型权重中吗？CMU新研究给-9d575e.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-强化学习学到的知识，真的只存在于模型权重中吗？CMU新研究给-9d575e.md"
+    },
+    {
+      "id": "5ceb13580129",
+      "title": "这届国产视频模型太卷了，拿下全球第一还要把推理成本砍六成",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-17T19:59:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-13",
+      "path": "data/news/2026-12-17/jiqizhixin-这届国产视频模型太卷了，拿下全球第一还要把推理成本砍六成-5ceb13.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-这届国产视频模型太卷了，拿下全球第一还要把推理成本砍六成-5ceb13.md"
+    },
+    {
+      "id": "76e65591263d",
+      "title": "AIROB消费级四足机器人Brio首次公开亮相",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-17T17:33:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-12",
+      "path": "data/news/2026-12-17/jiqizhixin-AIROB消费级四足机器人Brio首次公开亮相-76e655.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-AIROB消费级四足机器人Brio首次公开亮相-76e655.md"
+    },
+    {
+      "id": "432cc05cc5bf",
+      "title": "MIT数学家验完Claude的41项证明，又挖出了62项定理",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-17T17:01:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-11",
+      "path": "data/news/2026-12-17/jiqizhixin-MIT数学家验完Claude的41项证明，又挖出了62项定理-432cc0.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-MIT数学家验完Claude的41项证明，又挖出了62项定理-432cc0.md"
+    },
+    {
+      "id": "f8d4f144db2c",
+      "title": "从局部最优到跨阶段协同：快手UniRec重构级联排序优化",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-17T16:56:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-10",
+      "path": "data/news/2026-12-17/jiqizhixin-从局部最优到跨阶段协同：快手UniRec重构级联排序优化-f8d4f1.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-从局部最优到跨阶段协同：快手UniRec重构级联排序优化-f8d4f1.md"
+    },
+    {
+      "id": "fc71212fa140",
+      "title": "钛虎机器人发布行星关节模组 PG 系列，直击人形机器人承重关节痛点",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-17T15:56:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-9",
+      "path": "data/news/2026-12-17/jiqizhixin-钛虎机器人发布行星关节模组-PG-系列，直击人形机器人承重关-fc7121.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-钛虎机器人发布行星关节模组-PG-系列，直击人形机器人承重关-fc7121.md"
+    },
+    {
+      "id": "ca097d432726",
+      "title": "6台相机如何搞定空间/体积视频重建？清华等斩获SIGGRAPH Asia 2026顶级挑战赛冠军",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-17T15:22:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-8",
+      "path": "data/news/2026-12-17/jiqizhixin-6台相机如何搞定空间-体积视频重建？清华等斩获SIGGRAP-ca097d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-6台相机如何搞定空间-体积视频重建？清华等斩获SIGGRAP-ca097d.md"
+    },
+    {
+      "id": "0a2e10bc6f9c",
+      "title": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-17T15:05:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-7",
+      "path": "data/news/2026-12-17/jiqizhixin-Agent-落地企业，火山引擎给出一揽子开箱即用方案-0a2e10.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-Agent-落地企业，火山引擎给出一揽子开箱即用方案-0a2e10.md"
+    },
     {
       "id": "20b75c8cc760",
       "title": "比肩ElevenLabs！清华系语音大模型LingX-TTS 2.0冲上全球第四",

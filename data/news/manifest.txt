@@ -1,9 +1,17 @@
+2026-12-17/jiqizhixin-钛虎机器人发布行星关节模组-PG-系列，直击人形机器人承重关-fc7121.md
+2026-12-17/jiqizhixin-这届国产视频模型太卷了，拿下全球第一还要把推理成本砍六成-5ceb13.md
 2026-12-17/jiqizhixin-比肩ElevenLabs！清华系语音大模型LingX-TTS-20b75c.md
+2026-12-17/jiqizhixin-强化学习学到的知识，真的只存在于模型权重中吗？CMU新研究给-9d575e.md
 2026-12-17/jiqizhixin-多智能体团队能扩大多少科研能力？Anthropic展示智能体-05a31d.md
+2026-12-17/jiqizhixin-从局部最优到跨阶段协同：快手UniRec重构级联排序优化-f8d4f1.md
 2026-12-17/jiqizhixin-从冻结表征到端到端学习，清华叉院联合千寻智能，MIT等探索世-ef48dc.md
+2026-12-17/jiqizhixin-MIT数学家验完Claude的41项证明，又挖出了62项定理-432cc0.md
 2026-12-17/jiqizhixin-AnySearch-全面升级代码搜索能力，新增工程问答与二跳-ddec1f.md
+2026-12-17/jiqizhixin-Agent-落地企业，火山引擎给出一揽子开箱即用方案-0a2e10.md
 2026-12-17/jiqizhixin-AI音乐SOTA模型开源，ACE-Music-v1技术秘密大-3c809c.md
+2026-12-17/jiqizhixin-AIROB消费级四足机器人Brio首次公开亮相-76e655.md
 2026-12-17/jiqizhixin-7分钟：机器人长程能力暴涨10倍，π1模型问世-b09d1c.md
+2026-12-17/jiqizhixin-6台相机如何搞定空间-体积视频重建？清华等斩获SIGGRAP-ca097d.md
 2026-12-17/jiqizhixin-2026-量子科技和产业大会在合肥举行，中国量子产业发展到了-9dfb50.md
 2026-12-16/qbitai-花钱实测完谷歌Nano-Banana-3拆图层：抱歉，这次还-8e5e5f.md
 2026-12-16/qbitai-百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA-acd62d.md
