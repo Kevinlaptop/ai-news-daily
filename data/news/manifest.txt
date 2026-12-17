@@ -1,3 +1,10 @@
+2026-12-17/jiqizhixin-比肩ElevenLabs！清华系语音大模型LingX-TTS-20b75c.md
+2026-12-17/jiqizhixin-多智能体团队能扩大多少科研能力？Anthropic展示智能体-05a31d.md
+2026-12-17/jiqizhixin-从冻结表征到端到端学习，清华叉院联合千寻智能，MIT等探索世-ef48dc.md
+2026-12-17/jiqizhixin-AnySearch-全面升级代码搜索能力，新增工程问答与二跳-ddec1f.md
+2026-12-17/jiqizhixin-AI音乐SOTA模型开源，ACE-Music-v1技术秘密大-3c809c.md
+2026-12-17/jiqizhixin-7分钟：机器人长程能力暴涨10倍，π1模型问世-b09d1c.md
+2026-12-17/jiqizhixin-2026-量子科技和产业大会在合肥举行，中国量子产业发展到了-9dfb50.md
 2026-12-16/qbitai-花钱实测完谷歌Nano-Banana-3拆图层：抱歉，这次还-8e5e5f.md
 2026-12-16/qbitai-百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA-acd62d.md
 2026-12-16/qbitai-李连杰，已经在用Seedance-2.6了！-5a6336.md

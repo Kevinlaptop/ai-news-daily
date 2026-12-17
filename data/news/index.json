@@ -1,13 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T21:36:14+00:00",
-  "article_count": 389,
+  "generated_at": "2026-12-17T06:59:04+00:00",
+  "article_count": 396,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-16"
+    "to": "2026-12-17"
   },
   "counts_by_date": {
+    "2026-12-17": 7,
     "2026-12-16": 20,
     "2026-12-15": 28,
     "2026-12-14": 19,
@@ -30,7 +31,7 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 235,
+    "jiqizhixin": 242,
     "qbitai": 154
   },
   "sources": [
@@ -46,6 +47,83 @@
     }
   ],
   "articles": [
+    {
+      "id": "20b75c8cc760",
+      "title": "比肩ElevenLabs！清华系语音大模型LingX-TTS 2.0冲上全球第四",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-17T14:54:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-6",
+      "path": "data/news/2026-12-17/jiqizhixin-比肩ElevenLabs！清华系语音大模型LingX-TTS-20b75c.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-比肩ElevenLabs！清华系语音大模型LingX-TTS-20b75c.md"
+    },
+    {
+      "id": "05a31dd127f2",
+      "title": "多智能体团队能扩大多少科研能力？Anthropic展示智能体规模化应用实证",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-17T14:43:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-5",
+      "path": "data/news/2026-12-17/jiqizhixin-多智能体团队能扩大多少科研能力？Anthropic展示智能体-05a31d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-多智能体团队能扩大多少科研能力？Anthropic展示智能体-05a31d.md"
+    },
+    {
+      "id": "3c809c459866",
+      "title": "AI音乐SOTA模型开源，ACE Music v1技术秘密大公开",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-17T14:40:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-14-4",
+      "path": "data/news/2026-12-17/jiqizhixin-AI音乐SOTA模型开源，ACE-Music-v1技术秘密大-3c809c.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-AI音乐SOTA模型开源，ACE-Music-v1技术秘密大-3c809c.md"
+    },
+    {
+      "id": "9dfb50c0b28e",
+      "title": "2026 量子科技和产业大会在合肥举行，中国量子产业发展到了哪一步？",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-17T11:14:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-4",
+      "path": "data/news/2026-12-17/jiqizhixin-2026-量子科技和产业大会在合肥举行，中国量子产业发展到了-9dfb50.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-2026-量子科技和产业大会在合肥举行，中国量子产业发展到了-9dfb50.md"
+    },
+    {
+      "id": "ddec1ff9e234",
+      "title": "AnySearch 全面升级代码搜索能力，新增工程问答与二跳读取",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-17T11:10:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-3",
+      "path": "data/news/2026-12-17/jiqizhixin-AnySearch-全面升级代码搜索能力，新增工程问答与二跳-ddec1f.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-AnySearch-全面升级代码搜索能力，新增工程问答与二跳-ddec1f.md"
+    },
+    {
+      "id": "ef48dcc8be9f",
+      "title": "从冻结表征到端到端学习，清华叉院联合千寻智能，MIT等探索世界动作模型新范式",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-17T10:19:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17-2",
+      "path": "data/news/2026-12-17/jiqizhixin-从冻结表征到端到端学习，清华叉院联合千寻智能，MIT等探索世-ef48dc.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-从冻结表征到端到端学习，清华叉院联合千寻智能，MIT等探索世-ef48dc.md"
+    },
+    {
+      "id": "b09d1cb1d859",
+      "title": "7分钟：机器人长程能力暴涨10倍，π1模型问世",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-17T10:09:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-17",
+      "path": "data/news/2026-12-17/jiqizhixin-7分钟：机器人长程能力暴涨10倍，π1模型问世-b09d1c.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-7分钟：机器人长程能力暴涨10倍，π1模型问世-b09d1c.md"
+    },
     {
       "id": "b1cb6abdb00f",
       "title": "用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率降近七成",
