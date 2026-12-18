@@ -1,14 +1,15 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T18:16:15+00:00",
-  "article_count": 404,
+  "generated_at": "2026-12-18T06:22:51+00:00",
+  "article_count": 420,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-17"
+    "to": "2026-12-18"
   },
   "counts_by_date": {
-    "2026-12-17": 15,
+    "2026-12-18": 6,
+    "2026-12-17": 25,
     "2026-12-16": 20,
     "2026-12-15": 28,
     "2026-12-14": 19,
@@ -31,8 +32,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 250,
-    "qbitai": 154
+    "jiqizhixin": 256,
+    "qbitai": 164
   },
   "sources": [
     {
@@ -47,6 +48,72 @@
     }
   ],
   "articles": [
+    {
+      "id": "216149640b64",
+      "title": "从「预测单结构」到「开源决策框架」：智源发布OCDDE，揭示AI制药的推理时扩展潜力",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-18T14:20:00+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-18-6",
+      "path": "data/news/2026-12-18/jiqizhixin-从「预测单结构」到「开源决策框架」：智源发布OCDDE，揭示-216149.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-从「预测单结构」到「开源决策框架」：智源发布OCDDE，揭示-216149.md"
+    },
+    {
+      "id": "7458f8c06df0",
+      "title": "不只在高压线旁巡检，合肥企业让飞行机器人「上手」拧螺栓！",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-18T11:03:00+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-18-5",
+      "path": "data/news/2026-12-18/jiqizhixin-不只在高压线旁巡检，合肥企业让飞行机器人「上手」拧螺栓！-7458f8.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-不只在高压线旁巡检，合肥企业让飞行机器人「上手」拧螺栓！-7458f8.md"
+    },
+    {
+      "id": "9523288eca31",
+      "title": "上海交大、复旦团队逆向分析Skydive，开源双脑桌面智能体Open Skydive",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-18T10:49:00+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-18-4",
+      "path": "data/news/2026-12-18/jiqizhixin-上海交大、复旦团队逆向分析Skydive，开源双脑桌面智能体-952328.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-上海交大、复旦团队逆向分析Skydive，开源双脑桌面智能体-952328.md"
+    },
+    {
+      "id": "59b8c518a1ab",
+      "title": "当Agent学会「越狱」：亚马逊云科技用「纵深信任」给AI划边界",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-18T10:43:00+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-18-3",
+      "path": "data/news/2026-12-18/jiqizhixin-当Agent学会「越狱」：亚马逊云科技用「纵深信任」给AI划-59b8c5.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-当Agent学会「越狱」：亚马逊云科技用「纵深信任」给AI划-59b8c5.md"
+    },
+    {
+      "id": "473774a1a8ab",
+      "title": "AI生成的世界，终于可以伸手改变了！LynnReal AI携手创智开源全新世界模型，包揽HandWorldBench总榜前二",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-18T10:32:00+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-18-2",
+      "path": "data/news/2026-12-18/jiqizhixin-AI生成的世界，终于可以伸手改变了！LynnReal-AI携-473774.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-AI生成的世界，终于可以伸手改变了！LynnReal-AI携-473774.md"
+    },
+    {
+      "id": "04f61c635674",
+      "title": "刚刚，Anthropic拿出1亿美元，请全球科学家验证Claude的数百条「生物猜想」",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-18T10:20:00+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-18",
+      "path": "data/news/2026-12-18/jiqizhixin-刚刚，Anthropic拿出1亿美元，请全球科学家验证Cla-04f61c.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-刚刚，Anthropic拿出1亿美元，请全球科学家验证Cla-04f61c.md"
+    },
     {
       "id": "9d575eccaab1",
       "title": "强化学习学到的知识，真的只存在于模型权重中吗？CMU新研究给出答案",
@@ -68,6 +135,72 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-17-13",
       "path": "data/news/2026-12-17/jiqizhixin-这届国产视频模型太卷了，拿下全球第一还要把推理成本砍六成-5ceb13.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-这届国产视频模型太卷了，拿下全球第一还要把推理成本砍六成-5ceb13.md"
+    },
+    {
+      "id": "117e77df9afb",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-17T19:50:19+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "path": "data/news/2026-12-17/qbitai-推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放A-117e77.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/qbitai-推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放A-117e77.md"
+    },
+    {
+      "id": "757e7b3e0a7d",
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-17T19:48:44+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.qbitai.com/2026/12/517821.html",
+      "path": "data/news/2026-12-17/qbitai-还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究-757e7b.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/qbitai-还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究-757e7b.md"
+    },
+    {
+      "id": "3d57441a6211",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-17T18:54:26+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "path": "data/news/2026-12-17/qbitai-DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来-3d5744.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/qbitai-DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来-3d5744.md"
+    },
+    {
+      "id": "8353171cdda1",
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-17T18:00:11+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.qbitai.com/2026/12/517786.html",
+      "path": "data/news/2026-12-17/qbitai-迈向物理-AI-时代：威云创达探索空间智能与算力协同新路径-835317.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/qbitai-迈向物理-AI-时代：威云创达探索空间智能与算力协同新路径-835317.md"
+    },
+    {
+      "id": "866e9d20a061",
+      "title": "AIROB消费级四足机器人Brio首次公开亮相",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-17T17:49:46+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.qbitai.com/2026/12/517780.html",
+      "path": "data/news/2026-12-17/qbitai-AIROB消费级四足机器人Brio首次公开亮相-866e9d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/qbitai-AIROB消费级四足机器人Brio首次公开亮相-866e9d.md"
+    },
+    {
+      "id": "5ecab2cb2bd7",
+      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-17T17:34:39+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.qbitai.com/2026/12/517765.html",
+      "path": "data/news/2026-12-17/qbitai-OpenAI-Skydive一夜创飞具身智能，宇树才是“大睡-5ecab2.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/qbitai-OpenAI-Skydive一夜创飞具身智能，宇树才是“大睡-5ecab2.md"
     },
     {
       "id": "76e65591263d",
@@ -112,6 +245,17 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-17-9",
       "path": "data/news/2026-12-17/jiqizhixin-钛虎机器人发布行星关节模组-PG-系列，直击人形机器人承重关-fc7121.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-钛虎机器人发布行星关节模组-PG-系列，直击人形机器人承重关-fc7121.md"
+    },
+    {
+      "id": "6df43684c80f",
+      "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-17T15:50:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.qbitai.com/2026/12/517698.html",
+      "path": "data/news/2026-12-17/qbitai-762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何-6df436.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/qbitai-762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何-6df436.md"
     },
     {
       "id": "ca097d432726",
@@ -167,6 +311,39 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-14-4",
       "path": "data/news/2026-12-17/jiqizhixin-AI音乐SOTA模型开源，ACE-Music-v1技术秘密大-3c809c.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/jiqizhixin-AI音乐SOTA模型开源，ACE-Music-v1技术秘密大-3c809c.md"
+    },
+    {
+      "id": "014a9761ab58",
+      "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-17T14:04:03+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.qbitai.com/2026/12/517693.html",
+      "path": "data/news/2026-12-17/qbitai-OmAI联汇正式发布-OttoPlex-御行F1-智飞盒子，-014a97.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/qbitai-OmAI联汇正式发布-OttoPlex-御行F1-智飞盒子，-014a97.md"
+    },
+    {
+      "id": "e785fa94e5a3",
+      "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-17T13:39:59+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.qbitai.com/2026/12/517687.html",
+      "path": "data/news/2026-12-17/qbitai-覆盖-2.5-亿+真实源码，AnySearch-全面升级代码-e785fa.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/qbitai-覆盖-2.5-亿+真实源码，AnySearch-全面升级代码-e785fa.md"
+    },
+    {
+      "id": "eaa2f2c85500",
+      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-17T11:24:00+08:00",
+      "published_date": "2026-12-17",
+      "url": "https://www.qbitai.com/2026/12/517675.html",
+      "path": "data/news/2026-12-17/qbitai-腾讯混元发布Hy-Image3.5，支撑精准可控的专业创作工-eaa2f2.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-17/qbitai-腾讯混元发布Hy-Image3.5，支撑精准可控的专业创作工-eaa2f2.md"
     },
     {
       "id": "9dfb50c0b28e",
