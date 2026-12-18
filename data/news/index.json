@@ -1,14 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T06:22:51+00:00",
-  "article_count": 420,
+  "generated_at": "2026-12-18T18:01:32+00:00",
+  "article_count": 428,
   "date_range": {
     "from": "2026-11-27",
     "to": "2026-12-18"
   },
   "counts_by_date": {
-    "2026-12-18": 6,
+    "2026-12-18": 14,
     "2026-12-17": 25,
     "2026-12-16": 20,
     "2026-12-15": 28,
@@ -32,7 +32,7 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 256,
+    "jiqizhixin": 264,
     "qbitai": 164
   },
   "sources": [
@@ -48,6 +48,94 @@
     }
   ],
   "articles": [
+    {
+      "id": "0f16a8f9510b",
+      "title": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-18T23:08:00+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-18-14",
+      "path": "data/news/2026-12-18/jiqizhixin-GPT-6.3-Astra刚刚及格，GPT-6.2只有31分-0f16a8.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-GPT-6.3-Astra刚刚及格，GPT-6.2只有31分-0f16a8.md"
+    },
+    {
+      "id": "5b338ecd11ca",
+      "title": "「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-18T22:52:00+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-18-13",
+      "path": "data/news/2026-12-18/jiqizhixin-「逼走」Jeff-Dean，布林豪赌RSI，谷歌内部算力争夺-5b338e.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-「逼走」Jeff-Dean，布林豪赌RSI，谷歌内部算力争夺-5b338e.md"
+    },
+    {
+      "id": "f83e9a7b14fd",
+      "title": "GPT-6.3 Astra封神视频，被打假了？",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-18T22:47:00+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-18-12",
+      "path": "data/news/2026-12-18/jiqizhixin-GPT-6.3-Astra封神视频，被打假了？-f83e9a.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-GPT-6.3-Astra封神视频，被打假了？-f83e9a.md"
+    },
+    {
+      "id": "335c7c14ad38",
+      "title": "让AI越来越轻，让理解越来越深：灵宇宙顾嘉唯分享下一代AI产品思路",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-18T17:49:00+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-18-11",
+      "path": "data/news/2026-12-18/jiqizhixin-让AI越来越轻，让理解越来越深：灵宇宙顾嘉唯分享下一代AI产-335c7c.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-让AI越来越轻，让理解越来越深：灵宇宙顾嘉唯分享下一代AI产-335c7c.md"
+    },
+    {
+      "id": "8bc9353370ac",
+      "title": "技术开源｜具身大脑变小了，还能一样聪明吗？",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-18T15:25:00+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-18-10",
+      "path": "data/news/2026-12-18/jiqizhixin-技术开源｜具身大脑变小了，还能一样聪明吗？-8bc935.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-技术开源｜具身大脑变小了，还能一样聪明吗？-8bc935.md"
+    },
+    {
+      "id": "b9ed5dc65add",
+      "title": "火山引擎 FORCE 大会 GenMedia 论坛：AI 深入影视、广告与实体产业链路",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-18T15:17:00+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-18-9",
+      "path": "data/news/2026-12-18/jiqizhixin-火山引擎-FORCE-大会-GenMedia-论坛：AI-深-b9ed5d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-火山引擎-FORCE-大会-GenMedia-论坛：AI-深-b9ed5d.md"
+    },
+    {
+      "id": "f151184cbefc",
+      "title": "Anthropic发布AI辅助生物学研究目录，筛选出270条有价值猜想",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-18T14:40:00+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-18-8",
+      "path": "data/news/2026-12-18/jiqizhixin-Anthropic发布AI辅助生物学研究目录，筛选出270条-f15118.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-Anthropic发布AI辅助生物学研究目录，筛选出270条-f15118.md"
+    },
+    {
+      "id": "01cc74289d5d",
+      "title": "开放权重模型前五！Mistral联手英伟达连发两款新模型",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-18T14:28:00+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-18-7",
+      "path": "data/news/2026-12-18/jiqizhixin-开放权重模型前五！Mistral联手英伟达连发两款新模型-01cc74.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-开放权重模型前五！Mistral联手英伟达连发两款新模型-01cc74.md"
+    },
     {
       "id": "216149640b64",
       "title": "从「预测单结构」到「开源决策框架」：智源发布OCDDE，揭示AI制药的推理时扩展潜力",

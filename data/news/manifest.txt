@@ -1,8 +1,16 @@
+2026-12-18/jiqizhixin-让AI越来越轻，让理解越来越深：灵宇宙顾嘉唯分享下一代AI产-335c7c.md
+2026-12-18/jiqizhixin-火山引擎-FORCE-大会-GenMedia-论坛：AI-深-b9ed5d.md
+2026-12-18/jiqizhixin-技术开源｜具身大脑变小了，还能一样聪明吗？-8bc935.md
 2026-12-18/jiqizhixin-当Agent学会「越狱」：亚马逊云科技用「纵深信任」给AI划-59b8c5.md
+2026-12-18/jiqizhixin-开放权重模型前五！Mistral联手英伟达连发两款新模型-01cc74.md
 2026-12-18/jiqizhixin-刚刚，Anthropic拿出1亿美元，请全球科学家验证Cla-04f61c.md
 2026-12-18/jiqizhixin-从「预测单结构」到「开源决策框架」：智源发布OCDDE，揭示-216149.md
 2026-12-18/jiqizhixin-不只在高压线旁巡检，合肥企业让飞行机器人「上手」拧螺栓！-7458f8.md
 2026-12-18/jiqizhixin-上海交大、复旦团队逆向分析Skydive，开源双脑桌面智能体-952328.md
+2026-12-18/jiqizhixin-「逼走」Jeff-Dean，布林豪赌RSI，谷歌内部算力争夺-5b338e.md
+2026-12-18/jiqizhixin-GPT-6.3-Astra封神视频，被打假了？-f83e9a.md
+2026-12-18/jiqizhixin-GPT-6.3-Astra刚刚及格，GPT-6.2只有31分-0f16a8.md
+2026-12-18/jiqizhixin-Anthropic发布AI辅助生物学研究目录，筛选出270条-f15118.md
 2026-12-18/jiqizhixin-AI生成的世界，终于可以伸手改变了！LynnReal-AI携-473774.md
 2026-12-17/qbitai-还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究-757e7b.md
 2026-12-17/qbitai-迈向物理-AI-时代：威云创达探索空间智能与算力协同新路径-835317.md
