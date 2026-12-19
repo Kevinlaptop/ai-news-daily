@@ -1,3 +1,13 @@
+2026-12-19/jiqizhixin-跨维智能贾奎：论物理AI的绝对尺度与永恒性及其与大语言模型的-14eefe.md
+2026-12-19/jiqizhixin-让AI为芯片「降温」：Discovered-Material-6c5b50.md
+2026-12-19/jiqizhixin-告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，-e10bb2.md
+2026-12-19/jiqizhixin-单卡就能跑！Meta开源30B新模型，编程跑分追平2.8T--a6cd67.md
+2026-12-19/jiqizhixin-刚刚，Gemini-Helium来了！-bb2acd.md
+2026-12-19/jiqizhixin-刚刚，Anthropic开源编程语言Rattle！Rust危-378613.md
+2026-12-19/jiqizhixin-Skydive创死具身？7大模型迎来首个RUA实时大考，结果-beaaee.md
+2026-12-19/jiqizhixin-OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户-88a0f4.md
+2026-12-19/jiqizhixin-Manus-2.0登顶，GPT-6.3-Astra表现跃升，-a1d1be.md
+2026-12-19/jiqizhixin-Agent与Policy协同进化：让机器人系统从执行经验中持-85760f.md
 2026-12-18/qbitai-谷歌Jeff-Dean离职内幕曝光，谢尔盖·布林重新掌权-4c9bc0.md
 2026-12-18/qbitai-对话陈安妮：搞破产了都要做仿生Agent-568fe4.md
 2026-12-18/qbitai-创造奇迹！腾势Z量产电车纽北圈速第一-d9ee6f.md

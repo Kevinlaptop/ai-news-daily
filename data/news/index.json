@@ -1,13 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T06:00:06+00:00",
-  "article_count": 434,
+  "generated_at": "2026-12-19T17:30:17+00:00",
+  "article_count": 444,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-18"
+    "to": "2026-12-19"
   },
   "counts_by_date": {
+    "2026-12-19": 10,
     "2026-12-18": 20,
     "2026-12-17": 25,
     "2026-12-16": 20,
@@ -32,7 +33,7 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 264,
+    "jiqizhixin": 274,
     "qbitai": 170
   },
   "sources": [
@@ -48,6 +49,116 @@
     }
   ],
   "articles": [
+    {
+      "id": "6c5b505079fb",
+      "title": "让AI为芯片「降温」：Discovered Materials缩短材料研发周期",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-19T21:54:00+08:00",
+      "published_date": "2026-12-19",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-19-10",
+      "path": "data/news/2026-12-19/jiqizhixin-让AI为芯片「降温」：Discovered-Material-6c5b50.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/jiqizhixin-让AI为芯片「降温」：Discovered-Material-6c5b50.md"
+    },
+    {
+      "id": "e10bb2b47a2b",
+      "title": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-19T21:45:00+08:00",
+      "published_date": "2026-12-19",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-19-9",
+      "path": "data/news/2026-12-19/jiqizhixin-告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，-e10bb2.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/jiqizhixin-告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，-e10bb2.md"
+    },
+    {
+      "id": "88a0f44800bc",
+      "title": "OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-19T21:22:00+08:00",
+      "published_date": "2026-12-19",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-19-8",
+      "path": "data/news/2026-12-19/jiqizhixin-OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户-88a0f4.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/jiqizhixin-OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户-88a0f4.md"
+    },
+    {
+      "id": "a1d1be3cce6d",
+      "title": "Manus 2.0登顶，GPT-6.3 Astra表现跃升，Einsia AI揭示Agent视频剪辑与创作瓶颈",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-19T21:18:00+08:00",
+      "published_date": "2026-12-19",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-19-7",
+      "path": "data/news/2026-12-19/jiqizhixin-Manus-2.0登顶，GPT-6.3-Astra表现跃升，-a1d1be.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/jiqizhixin-Manus-2.0登顶，GPT-6.3-Astra表现跃升，-a1d1be.md"
+    },
+    {
+      "id": "a6cd6785cd54",
+      "title": "单卡就能跑！Meta开源30B新模型，编程跑分追平2.8T Kimi",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-19T20:49:00+08:00",
+      "published_date": "2026-12-19",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-19-6",
+      "path": "data/news/2026-12-19/jiqizhixin-单卡就能跑！Meta开源30B新模型，编程跑分追平2.8T--a6cd67.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/jiqizhixin-单卡就能跑！Meta开源30B新模型，编程跑分追平2.8T--a6cd67.md"
+    },
+    {
+      "id": "14eefe43b28a",
+      "title": "跨维智能贾奎：论物理AI的绝对尺度与永恒性及其与大语言模型的关系",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-19T20:36:00+08:00",
+      "published_date": "2026-12-19",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-19-5",
+      "path": "data/news/2026-12-19/jiqizhixin-跨维智能贾奎：论物理AI的绝对尺度与永恒性及其与大语言模型的-14eefe.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/jiqizhixin-跨维智能贾奎：论物理AI的绝对尺度与永恒性及其与大语言模型的-14eefe.md"
+    },
+    {
+      "id": "85760fa6c848",
+      "title": "Agent与Policy协同进化：让机器人系统从执行经验中持续提升",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-19T20:26:00+08:00",
+      "published_date": "2026-12-19",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-19-4",
+      "path": "data/news/2026-12-19/jiqizhixin-Agent与Policy协同进化：让机器人系统从执行经验中持-85760f.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/jiqizhixin-Agent与Policy协同进化：让机器人系统从执行经验中持-85760f.md"
+    },
+    {
+      "id": "beaaee3c3dc3",
+      "title": "Skydive创死具身？7大模型迎来首个RUA实时大考，结果反转了",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-19T20:15:00+08:00",
+      "published_date": "2026-12-19",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-19-3",
+      "path": "data/news/2026-12-19/jiqizhixin-Skydive创死具身？7大模型迎来首个RUA实时大考，结果-beaaee.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/jiqizhixin-Skydive创死具身？7大模型迎来首个RUA实时大考，结果-beaaee.md"
+    },
+    {
+      "id": "bb2acdf0c1e0",
+      "title": "刚刚，Gemini Helium来了！",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-19T19:57:00+08:00",
+      "published_date": "2026-12-19",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-19-2",
+      "path": "data/news/2026-12-19/jiqizhixin-刚刚，Gemini-Helium来了！-bb2acd.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/jiqizhixin-刚刚，Gemini-Helium来了！-bb2acd.md"
+    },
+    {
+      "id": "378613d7d554",
+      "title": "刚刚，Anthropic开源编程语言Rattle！Rust危？",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-19T19:53:00+08:00",
+      "published_date": "2026-12-19",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-19",
+      "path": "data/news/2026-12-19/jiqizhixin-刚刚，Anthropic开源编程语言Rattle！Rust危-378613.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/jiqizhixin-刚刚，Anthropic开源编程语言Rattle！Rust危-378613.md"
+    },
     {
       "id": "0f16a8f9510b",
       "title": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分",
