@@ -1,14 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T18:01:32+00:00",
-  "article_count": 428,
+  "generated_at": "2026-12-19T06:00:06+00:00",
+  "article_count": 434,
   "date_range": {
     "from": "2026-11-27",
     "to": "2026-12-18"
   },
   "counts_by_date": {
-    "2026-12-18": 14,
+    "2026-12-18": 20,
     "2026-12-17": 25,
     "2026-12-16": 20,
     "2026-12-15": 28,
@@ -33,7 +33,7 @@
   },
   "counts_by_source": {
     "jiqizhixin": 264,
-    "qbitai": 164
+    "qbitai": 170
   },
   "sources": [
     {
@@ -82,6 +82,28 @@
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-GPT-6.3-Astra封神视频，被打假了？-f83e9a.md"
     },
     {
+      "id": "d9ee6f1891c2",
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-18T22:40:25+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.qbitai.com/2026/12/517984.html",
+      "path": "data/news/2026-12-18/qbitai-创造奇迹！腾势Z量产电车纽北圈速第一-d9ee6f.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/qbitai-创造奇迹！腾势Z量产电车纽北圈速第一-d9ee6f.md"
+    },
+    {
+      "id": "cb926cb8e6fe",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-18T21:33:17+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "path": "data/news/2026-12-18/qbitai-刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手-cb926c.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/qbitai-刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手-cb926c.md"
+    },
+    {
       "id": "335c7c14ad38",
       "title": "让AI越来越轻，让理解越来越深：灵宇宙顾嘉唯分享下一代AI产品思路",
       "source_id": "jiqizhixin",
@@ -91,6 +113,39 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-18-11",
       "path": "data/news/2026-12-18/jiqizhixin-让AI越来越轻，让理解越来越深：灵宇宙顾嘉唯分享下一代AI产-335c7c.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-让AI越来越轻，让理解越来越深：灵宇宙顾嘉唯分享下一代AI产-335c7c.md"
+    },
+    {
+      "id": "db3aa1a0537c",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-18T17:38:37+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.qbitai.com/2026/12/517873.html",
+      "path": "data/news/2026-12-18/qbitai-两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》-db3aa1.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/qbitai-两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》-db3aa1.md"
+    },
+    {
+      "id": "568fe487d6c9",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-18T17:38:27+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.qbitai.com/2026/12/517876.html",
+      "path": "data/news/2026-12-18/qbitai-对话陈安妮：搞破产了都要做仿生Agent-568fe4.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/qbitai-对话陈安妮：搞破产了都要做仿生Agent-568fe4.md"
+    },
+    {
+      "id": "4c9bc0c69cfd",
+      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-18T17:32:41+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.qbitai.com/2026/12/517864.html",
+      "path": "data/news/2026-12-18/qbitai-谷歌Jeff-Dean离职内幕曝光，谢尔盖·布林重新掌权-4c9bc0.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/qbitai-谷歌Jeff-Dean离职内幕曝光，谢尔盖·布林重新掌权-4c9bc0.md"
     },
     {
       "id": "8bc9353370ac",
@@ -201,6 +256,17 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-18",
       "path": "data/news/2026-12-18/jiqizhixin-刚刚，Anthropic拿出1亿美元，请全球科学家验证Cla-04f61c.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/jiqizhixin-刚刚，Anthropic拿出1亿美元，请全球科学家验证Cla-04f61c.md"
+    },
+    {
+      "id": "c631d7ed2579",
+      "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-18T08:55:23+08:00",
+      "published_date": "2026-12-18",
+      "url": "https://www.qbitai.com/2026/12/517852.html",
+      "path": "data/news/2026-12-18/qbitai-L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Tok-c631d7.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-18/qbitai-L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Tok-c631d7.md"
     },
     {
       "id": "9d575eccaab1",
