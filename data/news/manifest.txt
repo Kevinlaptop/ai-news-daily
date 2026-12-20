@@ -1,3 +1,11 @@
+2026-12-20/jiqizhixin-答对了未必找全，看全了未必答对：ROAM-Bench揭开具身-34aed8.md
+2026-12-20/jiqizhixin-突发｜美国刚刚加码EDA管制，国产光子仿真引擎就宣布开源！-e8ce32.md
+2026-12-20/jiqizhixin-突发！OpenAI宣称又攻克一道千禧年难题「BSD秩猜想」-ae909e.md
+2026-12-20/jiqizhixin-开源社区反击Anthropic!「MIT+No-Claude-2d32e9.md
+2026-12-20/jiqizhixin-全网痛斥！Anthropic彻底禁止Claude用于AI开发-d6ef6f.md
+2026-12-20/jiqizhixin-不到24小时，一篇预言引爆科技圈，马斯克、李飞飞都来了-9de9e4.md
+2026-12-20/jiqizhixin-三体问题连粗算都难！GPT-6.2-Astra助攻MIT找到-c696cf.md
+2026-12-20/jiqizhixin-3AGameFactory-VFX：用上万棵「树」，让模型学-7bada2.md
 2026-12-19/qbitai-菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI-6266b9.md
 2026-12-19/qbitai-绷，GPT-6.3-Astra学会汽修了，听声就能修。。。-b02263.md
 2026-12-19/qbitai-清华数学系退学转码做3A，他带着1个亿逐梦游戏圈-97ebb1.md
