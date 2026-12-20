@@ -1,14 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T17:30:17+00:00",
-  "article_count": 444,
+  "generated_at": "2026-12-20T05:58:55+00:00",
+  "article_count": 450,
   "date_range": {
     "from": "2026-11-27",
     "to": "2026-12-19"
   },
   "counts_by_date": {
-    "2026-12-19": 10,
+    "2026-12-19": 16,
     "2026-12-18": 20,
     "2026-12-17": 25,
     "2026-12-16": 20,
@@ -33,8 +33,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 274,
-    "qbitai": 170
+    "qbitai": 176,
+    "jiqizhixin": 274
   },
   "sources": [
     {
@@ -49,6 +49,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "97ebb147f2c4",
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-19T23:59:08+08:00",
+      "published_date": "2026-12-19",
+      "url": "https://www.qbitai.com/2026/12/518011.html",
+      "path": "data/news/2026-12-19/qbitai-清华数学系退学转码做3A，他带着1个亿逐梦游戏圈-97ebb1.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/qbitai-清华数学系退学转码做3A，他带着1个亿逐梦游戏圈-97ebb1.md"
+    },
+    {
+      "id": "b02263a62ba6",
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-19T23:56:44+08:00",
+      "published_date": "2026-12-19",
+      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "path": "data/news/2026-12-19/qbitai-绷，GPT-6.3-Astra学会汽修了，听声就能修。。。-b02263.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/qbitai-绷，GPT-6.3-Astra学会汽修了，听声就能修。。。-b02263.md"
+    },
     {
       "id": "6c5b505079fb",
       "title": "让AI为芯片「降温」：Discovered Materials缩短材料研发周期",
@@ -158,6 +180,50 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-19",
       "path": "data/news/2026-12-19/jiqizhixin-刚刚，Anthropic开源编程语言Rattle！Rust危-378613.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/jiqizhixin-刚刚，Anthropic开源编程语言Rattle！Rust危-378613.md"
+    },
+    {
+      "id": "bdd126b079ee",
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-19T15:39:59+08:00",
+      "published_date": "2026-12-19",
+      "url": "https://www.qbitai.com/2026/12/517999.html",
+      "path": "data/news/2026-12-19/qbitai-A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元-bdd126.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/qbitai-A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元-bdd126.md"
+    },
+    {
+      "id": "d053a94b63fd",
+      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-19T08:48:24+08:00",
+      "published_date": "2026-12-19",
+      "url": "https://www.qbitai.com/2026/12/517993.html",
+      "path": "data/news/2026-12-19/qbitai-AI正在推动生物工程走向可编程时代-分子之心张德强@MEET-d053a9.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/qbitai-AI正在推动生物工程走向可编程时代-分子之心张德强@MEET-d053a9.md"
+    },
+    {
+      "id": "6266b9df85f2",
+      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-19T08:44:48+08:00",
+      "published_date": "2026-12-19",
+      "url": "https://www.qbitai.com/2026/12/517995.html",
+      "path": "data/news/2026-12-19/qbitai-菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI-6266b9.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/qbitai-菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI-6266b9.md"
+    },
+    {
+      "id": "1759a95e5e6b",
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-19T08:38:55+08:00",
+      "published_date": "2026-12-19",
+      "url": "https://www.qbitai.com/2026/12/517989.html",
+      "path": "data/news/2026-12-19/qbitai-刚刚，谷歌发布新一代Gemini：为并行开发而生-1759a9.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-19/qbitai-刚刚，谷歌发布新一代Gemini：为并行开发而生-1759a9.md"
     },
     {
       "id": "0f16a8f9510b",
