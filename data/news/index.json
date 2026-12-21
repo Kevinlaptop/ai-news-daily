@@ -1,14 +1,15 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T17:39:53+00:00",
-  "article_count": 458,
+  "generated_at": "2026-12-21T07:01:12+00:00",
+  "article_count": 475,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-20"
+    "to": "2026-12-21"
   },
   "counts_by_date": {
-    "2026-12-20": 8,
+    "2026-12-21": 8,
+    "2026-12-20": 17,
     "2026-12-19": 16,
     "2026-12-18": 20,
     "2026-12-17": 25,
@@ -34,8 +35,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 282,
-    "qbitai": 176
+    "jiqizhixin": 290,
+    "qbitai": 185
   },
   "sources": [
     {
@@ -50,6 +51,94 @@
     }
   ],
   "articles": [
+    {
+      "id": "32a6930114a0",
+      "title": "酶活性达野生型14倍，闭环自我改进的蛋白世界模型来了",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-21T14:47:00+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-8",
+      "path": "data/news/2026-12-21/jiqizhixin-酶活性达野生型14倍，闭环自我改进的蛋白世界模型来了-32a693.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/jiqizhixin-酶活性达野生型14倍，闭环自我改进的蛋白世界模型来了-32a693.md"
+    },
+    {
+      "id": "9d5e992acc50",
+      "title": "从 4 小时到 5 分钟，阳光电源在合肥孵化了一家工业 AI 公司",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-21T14:42:00+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-7",
+      "path": "data/news/2026-12-21/jiqizhixin-从-4-小时到-5-分钟，阳光电源在合肥孵化了一家工业-AI-9d5e99.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/jiqizhixin-从-4-小时到-5-分钟，阳光电源在合肥孵化了一家工业-AI-9d5e99.md"
+    },
+    {
+      "id": "f2f674841cbe",
+      "title": "T-RO | Haptic SLAM：让机器人在操作中感知世界，统一触觉感知、规划与控制",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-21T14:33:00+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-6",
+      "path": "data/news/2026-12-21/jiqizhixin-T-RO-Haptic-SLAM：让机器人在操作中感知世界，-f2f674.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/jiqizhixin-T-RO-Haptic-SLAM：让机器人在操作中感知世界，-f2f674.md"
+    },
+    {
+      "id": "ecc6542e1cf8",
+      "title": "这回轮到Anthropic被封了！开发者直接「拔网线」，英伟达也下场了",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-21T14:24:00+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-5",
+      "path": "data/news/2026-12-21/jiqizhixin-这回轮到Anthropic被封了！开发者直接「拔网线」，英伟-ecc654.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/jiqizhixin-这回轮到Anthropic被封了！开发者直接「拔网线」，英伟-ecc654.md"
+    },
+    {
+      "id": "6d6553f28368",
+      "title": "灵溪人工智能与精神健康大会在沪举办 灵溪实验室开源多模态心理大模型",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-21T11:23:00+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-4",
+      "path": "data/news/2026-12-21/jiqizhixin-灵溪人工智能与精神健康大会在沪举办-灵溪实验室开源多模态心理-6d6553.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/jiqizhixin-灵溪人工智能与精神健康大会在沪举办-灵溪实验室开源多模态心理-6d6553.md"
+    },
+    {
+      "id": "cfc18e977a99",
+      "title": "无人在环：让AI智能体自己为机器人搭建Harness，最难精细操作任务登顶，真机零样本部署",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-21T11:03:00+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-3",
+      "path": "data/news/2026-12-21/jiqizhixin-无人在环：让AI智能体自己为机器人搭建Harness，最难精-cfc18e.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/jiqizhixin-无人在环：让AI智能体自己为机器人搭建Harness，最难精-cfc18e.md"
+    },
+    {
+      "id": "38af27e5f89d",
+      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-21T10:47:00+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-2",
+      "path": "data/news/2026-12-21/jiqizhixin-从世界预测到自主进化，优必选-Thinker-RSI-构建机-38af27.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/jiqizhixin-从世界预测到自主进化，优必选-Thinker-RSI-构建机-38af27.md"
+    },
+    {
+      "id": "f1a0fbca9423",
+      "title": "Anthropic惹毛AI圈！网友：Claude究竟站在了多少人的肩膀上？",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-21T10:35:00+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21",
+      "path": "data/news/2026-12-21/jiqizhixin-Anthropic惹毛AI圈！网友：Claude究竟站在了多-f1a0fb.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/jiqizhixin-Anthropic惹毛AI圈！网友：Claude究竟站在了多-f1a0fb.md"
+    },
     {
       "id": "34aed8f7f528",
       "title": "答对了未必找全，看全了未必答对：ROAM-Bench揭开具身空间智能的「侥幸」与困境",
@@ -71,6 +160,17 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-20-7",
       "path": "data/news/2026-12-20/jiqizhixin-开源社区反击Anthropic!「MIT+No-Claude-2d32e9.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-20/jiqizhixin-开源社区反击Anthropic!「MIT+No-Claude-2d32e9.md"
+    },
+    {
+      "id": "7308d39b6427",
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-20T21:21:15+08:00",
+      "published_date": "2026-12-20",
+      "url": "https://www.qbitai.com/2026/12/518200.html",
+      "path": "data/news/2026-12-20/qbitai-端侧AI“撞线前夜”已至-面壁姚远@MEET2027-7308d3.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-20/qbitai-端侧AI“撞线前夜”已至-面壁姚远@MEET2027-7308d3.md"
     },
     {
       "id": "e8ce325084ea",
@@ -95,6 +195,17 @@
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-20/jiqizhixin-全网痛斥！Anthropic彻底禁止Claude用于AI开发-d6ef6f.md"
     },
     {
+      "id": "47b58e0c3f21",
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-20T21:10:09+08:00",
+      "published_date": "2026-12-20",
+      "url": "https://www.qbitai.com/2026/12/518186.html",
+      "path": "data/news/2026-12-20/qbitai-华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！-47b58e.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-20/qbitai-华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！-47b58e.md"
+    },
+    {
       "id": "ae909eea83d8",
       "title": "突发！OpenAI宣称又攻克一道千禧年难题「BSD秩猜想」",
       "source_id": "jiqizhixin",
@@ -117,6 +228,17 @@
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-20/jiqizhixin-三体问题连粗算都难！GPT-6.2-Astra助攻MIT找到-c696cf.md"
     },
     {
+      "id": "4c58e7cfdac9",
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-20T20:53:41+08:00",
+      "published_date": "2026-12-20",
+      "url": "https://www.qbitai.com/2026/12/518072.html",
+      "path": "data/news/2026-12-20/qbitai-乐！AI入侵服务器半路去玩游戏，GPT-Claude-Qwe-4c58e7.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-20/qbitai-乐！AI入侵服务器半路去玩游戏，GPT-Claude-Qwe-4c58e7.md"
+    },
+    {
       "id": "7bada266b90c",
       "title": "3AGameFactory-VFX：用上万棵「树」，让模型学会做游戏特效",
       "source_id": "jiqizhixin",
@@ -128,6 +250,17 @@
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-20/jiqizhixin-3AGameFactory-VFX：用上万棵「树」，让模型学-7bada2.md"
     },
     {
+      "id": "73c90c7e7fe9",
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-20T20:47:42+08:00",
+      "published_date": "2026-12-20",
+      "url": "https://www.qbitai.com/2026/12/518024.html",
+      "path": "data/news/2026-12-20/qbitai-马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年-73c90c.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-20/qbitai-马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年-73c90c.md"
+    },
+    {
       "id": "9de9e40bde1b",
       "title": "不到24小时，一篇预言引爆科技圈，马斯克、李飞飞都来了",
       "source_id": "jiqizhixin",
@@ -137,6 +270,61 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-20",
       "path": "data/news/2026-12-20/jiqizhixin-不到24小时，一篇预言引爆科技圈，马斯克、李飞飞都来了-9de9e4.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-20/jiqizhixin-不到24小时，一篇预言引爆科技圈，马斯克、李飞飞都来了-9de9e4.md"
+    },
+    {
+      "id": "da86a67d4c64",
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-20T17:23:58+08:00",
+      "published_date": "2026-12-20",
+      "url": "https://www.qbitai.com/2026/12/518027.html",
+      "path": "data/news/2026-12-20/qbitai-多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜M-da86a6.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-20/qbitai-多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜M-da86a6.md"
+    },
+    {
+      "id": "c172c44b4b77",
+      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-20T17:19:59+08:00",
+      "published_date": "2026-12-20",
+      "url": "https://www.qbitai.com/2026/12/518025.html",
+      "path": "data/news/2026-12-20/qbitai-4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助-c172c4.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-20/qbitai-4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助-c172c4.md"
+    },
+    {
+      "id": "44d8c45066a3",
+      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-20T15:11:46+08:00",
+      "published_date": "2026-12-20",
+      "url": "https://www.qbitai.com/2026/12/518022.html",
+      "path": "data/news/2026-12-20/qbitai-论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得-44d8c4.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-20/qbitai-论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得-44d8c4.md"
+    },
+    {
+      "id": "725d67044b60",
+      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-20T15:04:25+08:00",
+      "published_date": "2026-12-20",
+      "url": "https://www.qbitai.com/2026/12/518015.html",
+      "path": "data/news/2026-12-20/qbitai-从世界预测到自主进化，优必选-Thinker-RSI-构建机-725d67.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-20/qbitai-从世界预测到自主进化，优必选-Thinker-RSI-构建机-725d67.md"
+    },
+    {
+      "id": "19cf8512cb23",
+      "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-20T15:02:36+08:00",
+      "published_date": "2026-12-20",
+      "url": "https://www.qbitai.com/2026/12/518018.html",
+      "path": "data/news/2026-12-20/qbitai-A社对外限速对内放行，下一代Opus不许外人用于大模型预训练-19cf85.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-20/qbitai-A社对外限速对内放行，下一代Opus不许外人用于大模型预训练-19cf85.md"
     },
     {
       "id": "97ebb147f2c4",
