@@ -1,14 +1,15 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T07:01:12+00:00",
-  "article_count": 475,
+  "generated_at": "2026-12-21T21:34:07+00:00",
+  "article_count": 489,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-21"
+    "to": "2026-12-22"
   },
   "counts_by_date": {
-    "2026-12-21": 8,
+    "2026-12-22": 2,
+    "2026-12-21": 20,
     "2026-12-20": 17,
     "2026-12-19": 16,
     "2026-12-18": 20,
@@ -35,8 +36,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 290,
-    "qbitai": 185
+    "qbitai": 194,
+    "jiqizhixin": 295
   },
   "sources": [
     {
@@ -51,6 +52,127 @@
     }
   ],
   "articles": [
+    {
+      "id": "fe64f4ab6a82",
+      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-22T02:42:33+08:00",
+      "published_date": "2026-12-22",
+      "url": "https://www.qbitai.com/2026/12/518444.html",
+      "path": "data/news/2026-12-22/qbitai-砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业A-fe64f4.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-22/qbitai-砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业A-fe64f4.md"
+    },
+    {
+      "id": "b6808cbbb626",
+      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-22T02:26:18+08:00",
+      "published_date": "2026-12-22",
+      "url": "https://www.qbitai.com/2026/12/518393.html",
+      "path": "data/news/2026-12-22/qbitai-参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了-b6808c.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-22/qbitai-参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了-b6808c.md"
+    },
+    {
+      "id": "0bed398bdcda",
+      "title": "理解与生成真的冲突吗？港大MMLab联合Meta提出统一多模态模型Fuxi",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-21T19:48:00+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-13",
+      "path": "data/news/2026-12-21/jiqizhixin-理解与生成真的冲突吗？港大MMLab联合Meta提出统一多模-0bed39.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/jiqizhixin-理解与生成真的冲突吗？港大MMLab联合Meta提出统一多模-0bed39.md"
+    },
+    {
+      "id": "a03c2ef247d0",
+      "title": "前沿交汇｜AI Agent 迎战量子真机！惨败",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-21T19:43:00+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-12",
+      "path": "data/news/2026-12-21/jiqizhixin-前沿交汇｜AI-Agent-迎战量子真机！惨败-a03c2e.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/jiqizhixin-前沿交汇｜AI-Agent-迎战量子真机！惨败-a03c2e.md"
+    },
+    {
+      "id": "6d2fc551ca5e",
+      "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-21T18:55:33+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.qbitai.com/2026/12/518369.html",
+      "path": "data/news/2026-12-21/qbitai-AI圈爆火的Coding-Video，LibTV100积分一-6d2fc5.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/qbitai-AI圈爆火的Coding-Video，LibTV100积分一-6d2fc5.md"
+    },
+    {
+      "id": "873bc648b0ec",
+      "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-21T18:35:36+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.qbitai.com/2026/12/518337.html",
+      "path": "data/news/2026-12-21/qbitai-GitHub破9.6万星！vLLM上海年度收官：3700+贡-873bc6.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/qbitai-GitHub破9.6万星！vLLM上海年度收官：3700+贡-873bc6.md"
+    },
+    {
+      "id": "56789aa35770",
+      "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-21T16:34:59+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.qbitai.com/2026/12/518311.html",
+      "path": "data/news/2026-12-21/qbitai-清华团队等20余家机构开源RUABench，覆盖73项动态任-56789a.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/qbitai-清华团队等20余家机构开源RUABench，覆盖73项动态任-56789a.md"
+    },
+    {
+      "id": "ed06c1aa54f4",
+      "title": "50个照片般逼真的场景、100个全身控制任务，Humanoid World实测人形机器人零样本Sim2Real迁移",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-21T16:22:00+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-11",
+      "path": "data/news/2026-12-21/jiqizhixin-50个照片般逼真的场景、100个全身控制任务，Humanoi-ed06c1.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/jiqizhixin-50个照片般逼真的场景、100个全身控制任务，Humanoi-ed06c1.md"
+    },
+    {
+      "id": "4ea0a63fbc76",
+      "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-21T16:12:50+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.qbitai.com/2026/12/518294.html",
+      "path": "data/news/2026-12-21/qbitai-AI-Coding的下一站，是一块电路板！Codex、Cla-4ea0a6.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/qbitai-AI-Coding的下一站，是一块电路板！Codex、Cla-4ea0a6.md"
+    },
+    {
+      "id": "f9ba69414974",
+      "title": "日处理超100万亿Token！DeepSeek揭秘为何用6000块SSD做缓存",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-21T16:08:00+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-10",
+      "path": "data/news/2026-12-21/jiqizhixin-日处理超100万亿Token！DeepSeek揭秘为何用60-f9ba69.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/jiqizhixin-日处理超100万亿Token！DeepSeek揭秘为何用60-f9ba69.md"
+    },
+    {
+      "id": "919daafb227c",
+      "title": "「你需要爱因斯坦给你倒咖啡吗？」地平线押注端侧具身智能",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-21T16:01:00+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-9",
+      "path": "data/news/2026-12-21/jiqizhixin-「你需要爱因斯坦给你倒咖啡吗？」地平线押注端侧具身智能-919daa.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/jiqizhixin-「你需要爱因斯坦给你倒咖啡吗？」地平线押注端侧具身智能-919daa.md"
+    },
     {
       "id": "32a6930114a0",
       "title": "酶活性达野生型14倍，闭环自我改进的蛋白世界模型来了",
@@ -74,6 +196,17 @@
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/jiqizhixin-从-4-小时到-5-分钟，阳光电源在合肥孵化了一家工业-AI-9d5e99.md"
     },
     {
+      "id": "bd2eec677e2c",
+      "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-21T14:39:21+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.qbitai.com/2026/12/518289.html",
+      "path": "data/news/2026-12-21/qbitai-小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，-bd2eec.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/qbitai-小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，-bd2eec.md"
+    },
+    {
       "id": "f2f674841cbe",
       "title": "T-RO | Haptic SLAM：让机器人在操作中感知世界，统一触觉感知、规划与控制",
       "source_id": "jiqizhixin",
@@ -94,6 +227,17 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-21-5",
       "path": "data/news/2026-12-21/jiqizhixin-这回轮到Anthropic被封了！开发者直接「拔网线」，英伟-ecc654.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/jiqizhixin-这回轮到Anthropic被封了！开发者直接「拔网线」，英伟-ecc654.md"
+    },
+    {
+      "id": "fb685dd0a0f6",
+      "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-21T12:16:35+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.qbitai.com/2026/12/518286.html",
+      "path": "data/news/2026-12-21/qbitai-OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方-fb685d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/qbitai-OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方-fb685d.md"
     },
     {
       "id": "6d6553f28368",
@@ -138,6 +282,17 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-21",
       "path": "data/news/2026-12-21/jiqizhixin-Anthropic惹毛AI圈！网友：Claude究竟站在了多-f1a0fb.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/jiqizhixin-Anthropic惹毛AI圈！网友：Claude究竟站在了多-f1a0fb.md"
+    },
+    {
+      "id": "6c4863a4eb9b",
+      "title": "李斌回应单电机「违背祖训」：打脸就打吧！",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-21T09:00:19+08:00",
+      "published_date": "2026-12-21",
+      "url": "https://www.qbitai.com/2026/12/518279.html",
+      "path": "data/news/2026-12-21/qbitai-李斌回应单电机「违背祖训」：打脸就打吧！-6c4863.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-21/qbitai-李斌回应单电机「违背祖训」：打脸就打吧！-6c4863.md"
     },
     {
       "id": "34aed8f7f528",
