@@ -1,14 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T07:25:33+00:00",
-  "article_count": 505,
+  "generated_at": "2026-12-22T19:51:54+00:00",
+  "article_count": 519,
   "date_range": {
     "from": "2026-11-27",
     "to": "2026-12-22"
   },
   "counts_by_date": {
-    "2026-12-22": 18,
+    "2026-12-22": 32,
     "2026-12-21": 20,
     "2026-12-20": 17,
     "2026-12-19": 16,
@@ -36,8 +36,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "qbitai": 204,
-    "jiqizhixin": 301
+    "qbitai": 210,
+    "jiqizhixin": 309
   },
   "sources": [
     {
@@ -52,6 +52,160 @@
     }
   ],
   "articles": [
+    {
+      "id": "32f097ffb203",
+      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-22T22:06:26+08:00",
+      "published_date": "2026-12-22",
+      "url": "https://www.qbitai.com/2026/12/518871.html",
+      "path": "data/news/2026-12-22/qbitai-教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都-32f097.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-22/qbitai-教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都-32f097.md"
+    },
+    {
+      "id": "85451de35d0b",
+      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-22T20:54:47+08:00",
+      "published_date": "2026-12-22",
+      "url": "https://www.qbitai.com/2026/12/518852.html",
+      "path": "data/news/2026-12-22/qbitai-厘清智能发布Litchi-World，推动机器人训练环境随任-85451d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-22/qbitai-厘清智能发布Litchi-World，推动机器人训练环境随任-85451d.md"
+    },
+    {
+      "id": "26a6a6a6065b",
+      "title": "厘清智能发布 Litchi World 白皮书，面向 Physical AI 构建多尺度物理仿真平台",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-22T20:20:00+08:00",
+      "published_date": "2026-12-22",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-22-14",
+      "path": "data/news/2026-12-22/jiqizhixin-厘清智能发布-Litchi-World-白皮书，面向-Phy-26a6a6.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-22/jiqizhixin-厘清智能发布-Litchi-World-白皮书，面向-Phy-26a6a6.md"
+    },
+    {
+      "id": "7f4587aef4ed",
+      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-22T19:40:54+08:00",
+      "published_date": "2026-12-22",
+      "url": "https://www.qbitai.com/2026/12/518834.html",
+      "path": "data/news/2026-12-22/qbitai-模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机-7f4587.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-22/qbitai-模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机-7f4587.md"
+    },
+    {
+      "id": "3e4391d11f04",
+      "title": "让机器人先验证再执行！MMLab@NTU提出LEAP，用Lean 4表达可行动作集合",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-22T19:37:00+08:00",
+      "published_date": "2026-12-22",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-22-13",
+      "path": "data/news/2026-12-22/jiqizhixin-让机器人先验证再执行！MMLab@NTU提出LEAP，用Le-3e4391.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-22/jiqizhixin-让机器人先验证再执行！MMLab@NTU提出LEAP，用Le-3e4391.md"
+    },
+    {
+      "id": "6914e6347b99",
+      "title": "GPT-Ada强势席卷具身！参评登顶的是国内权威榜单RoboColiseum",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-22T19:28:00+08:00",
+      "published_date": "2026-12-22",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-22-12",
+      "path": "data/news/2026-12-22/jiqizhixin-GPT-Ada强势席卷具身！参评登顶的是国内权威榜单Robo-6914e6.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-22/jiqizhixin-GPT-Ada强势席卷具身！参评登顶的是国内权威榜单Robo-6914e6.md"
+    },
+    {
+      "id": "0c117cfbe797",
+      "title": "让生图系统学会「用对参考」：LongBanana用4670项检查，拆解多图生成的错误",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-22T18:00:00+08:00",
+      "published_date": "2026-12-22",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-22-11",
+      "path": "data/news/2026-12-22/jiqizhixin-让生图系统学会「用对参考」：LongBanana用4670项-0c117c.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-22/jiqizhixin-让生图系统学会「用对参考」：LongBanana用4670项-0c117c.md"
+    },
+    {
+      "id": "73f982d56e57",
+      "title": "腾势Z9S预售，迪迪虾也要上车了",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-22T17:50:34+08:00",
+      "published_date": "2026-12-22",
+      "url": "https://www.qbitai.com/2026/12/518830.html",
+      "path": "data/news/2026-12-22/qbitai-腾势Z9S预售，迪迪虾也要上车了-73f982.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-22/qbitai-腾势Z9S预售，迪迪虾也要上车了-73f982.md"
+    },
+    {
+      "id": "9e33d43ec7e1",
+      "title": "Claude Opus 5.6好不好用？它好像不太想让你用",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-22T17:50:00+08:00",
+      "published_date": "2026-12-22",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-22-10",
+      "path": "data/news/2026-12-22/jiqizhixin-Claude-Opus-5.6好不好用？它好像不太想让你用-9e33d4.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-22/jiqizhixin-Claude-Opus-5.6好不好用？它好像不太想让你用-9e33d4.md"
+    },
+    {
+      "id": "020b96171912",
+      "title": "GPT-Ada强势杀入具身，「动作模型」就没用了？这里有个新答案",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-22T17:33:00+08:00",
+      "published_date": "2026-12-22",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-22-9",
+      "path": "data/news/2026-12-22/jiqizhixin-GPT-Ada强势杀入具身，「动作模型」就没用了？这里有个新-020b96.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-22/jiqizhixin-GPT-Ada强势杀入具身，「动作模型」就没用了？这里有个新-020b96.md"
+    },
+    {
+      "id": "e3115d61ece8",
+      "title": "2027 AI进化峰会全日程揭晓！与前沿探索者预见下一轮智能跃迁",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-22T15:39:00+08:00",
+      "published_date": "2026-12-22",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-22-8",
+      "path": "data/news/2026-12-22/jiqizhixin-2027-AI进化峰会全日程揭晓！与前沿探索者预见下一轮智能-e3115d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-22/jiqizhixin-2027-AI进化峰会全日程揭晓！与前沿探索者预见下一轮智能-e3115d.md"
+    },
+    {
+      "id": "95ece2f5917d",
+      "title": "Claude Sonnet 5.5登顶，多拿4.5分成本高出15倍，Einsia AI发布长程黑盒软件复现基准",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-22T15:36:00+08:00",
+      "published_date": "2026-12-22",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-22-7",
+      "path": "data/news/2026-12-22/jiqizhixin-Claude-Sonnet-5.5登顶，多拿4.5分成本高出-95ece2.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-22/jiqizhixin-Claude-Sonnet-5.5登顶，多拿4.5分成本高出-95ece2.md"
+    },
+    {
+      "id": "d79d153617dc",
+      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-22T14:31:15+08:00",
+      "published_date": "2026-12-22",
+      "url": "https://www.qbitai.com/2026/12/518786.html",
+      "path": "data/news/2026-12-22/qbitai-灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清-d79d15.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-22/qbitai-灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清-d79d15.md"
+    },
+    {
+      "id": "74df241bfec1",
+      "title": "5系报价跌破23万？！宝马降价降出热搜了",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-22T14:18:37+08:00",
+      "published_date": "2026-12-22",
+      "url": "https://www.qbitai.com/2026/12/518770.html",
+      "path": "data/news/2026-12-22/qbitai-5系报价跌破23万？！宝马降价降出热搜了-74df24.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-22/qbitai-5系报价跌破23万？！宝马降价降出热搜了-74df24.md"
+    },
     {
       "id": "91dad0b463e1",
       "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
