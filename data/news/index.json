@@ -1,14 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T06:58:15+00:00",
-  "article_count": 535,
+  "generated_at": "2026-12-23T19:30:47+00:00",
+  "article_count": 543,
   "date_range": {
     "from": "2026-11-27",
     "to": "2026-12-23"
   },
   "counts_by_date": {
-    "2026-12-23": 16,
+    "2026-12-23": 24,
     "2026-12-22": 32,
     "2026-12-21": 20,
     "2026-12-20": 17,
@@ -37,8 +37,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 319,
-    "qbitai": 216
+    "qbitai": 220,
+    "jiqizhixin": 323
   },
   "sources": [
     {
@@ -53,6 +53,83 @@
     }
   ],
   "articles": [
+    {
+      "id": "4f3d1b468500",
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-23T22:10:35+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.qbitai.com/2026/12/519073.html",
+      "path": "data/news/2026-12-23/qbitai-面向物理AI规模化落地打造基础设施-百度百舸让具身模型更快跑-4f3d1b.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/qbitai-面向物理AI规模化落地打造基础设施-百度百舸让具身模型更快跑-4f3d1b.md"
+    },
+    {
+      "id": "777a47707c76",
+      "title": "Claude能发现暗物质吗？物理学家用AI把实验成本减半",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-23T20:16:00+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23-14",
+      "path": "data/news/2026-12-23/jiqizhixin-Claude能发现暗物质吗？物理学家用AI把实验成本减半-777a47.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/jiqizhixin-Claude能发现暗物质吗？物理学家用AI把实验成本减半-777a47.md"
+    },
+    {
+      "id": "a38e07524000",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-23T18:32:35+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.qbitai.com/2026/12/519067.html",
+      "path": "data/news/2026-12-23/qbitai-物原科技发布-TensorAxiom，推动工业仿真迈入通用物-a38e07.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/qbitai-物原科技发布-TensorAxiom，推动工业仿真迈入通用物-a38e07.md"
+    },
+    {
+      "id": "9d95437dd484",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-23T17:14:00+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23-13",
+      "path": "data/news/2026-12-23/jiqizhixin-物原科技发布-TensorAxiom，推动工业仿真迈入通用物-9d9543.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/jiqizhixin-物原科技发布-TensorAxiom，推动工业仿真迈入通用物-9d9543.md"
+    },
+    {
+      "id": "76cac8714034",
+      "title": "LogicOrigin：找到权重空间编程的数学机理，0.4秒教会机器人后空翻",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-23T16:51:00+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23-12",
+      "path": "data/news/2026-12-23/jiqizhixin-LogicOrigin：找到权重空间编程的数学机理，0.4秒-76cac8.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/jiqizhixin-LogicOrigin：找到权重空间编程的数学机理，0.4秒-76cac8.md"
+    },
+    {
+      "id": "b09cfae42acf",
+      "title": "MoveBench 横评 29 款大模型，AI 教练最难的一关是个性化编课",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-23T16:32:00+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23-11",
+      "path": "data/news/2026-12-23/jiqizhixin-MoveBench-横评-29-款大模型，AI-教练最难的一-b09cfa.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/jiqizhixin-MoveBench-横评-29-款大模型，AI-教练最难的一-b09cfa.md"
+    },
+    {
+      "id": "066837503157",
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-23T14:35:16+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.qbitai.com/2026/12/519046.html",
+      "path": "data/news/2026-12-23/qbitai-WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点-066837.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/qbitai-WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点-066837.md"
+    },
     {
       "id": "7ce2cf044880",
       "title": "让人类经验成为灵巧手的训练教材：清华、生数科技推出DexWAM",
@@ -74,6 +151,17 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-23-9",
       "path": "data/news/2026-12-23/jiqizhixin-当钢铁巨兽与人形机器人共享「大脑」：中联重科的物理AI解法-f57809.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/jiqizhixin-当钢铁巨兽与人形机器人共享「大脑」：中联重科的物理AI解法-f57809.md"
+    },
+    {
+      "id": "c6319e64009b",
+      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-23T13:52:33+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.qbitai.com/2026/12/519021.html",
+      "path": "data/news/2026-12-23/qbitai-李开复被问到「大睡理论」：有些公司睡一觉确实没了-c6319e.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/qbitai-李开复被问到「大睡理论」：有些公司睡一觉确实没了-c6319e.md"
     },
     {
       "id": "a11ef8816f29",
