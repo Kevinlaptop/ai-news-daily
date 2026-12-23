@@ -1,13 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T19:51:54+00:00",
-  "article_count": 519,
+  "generated_at": "2026-12-23T06:58:15+00:00",
+  "article_count": 535,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
   },
   "counts_by_date": {
+    "2026-12-23": 16,
     "2026-12-22": 32,
     "2026-12-21": 20,
     "2026-12-20": 17,
@@ -36,8 +37,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "qbitai": 210,
-    "jiqizhixin": 309
+    "jiqizhixin": 319,
+    "qbitai": 216
   },
   "sources": [
     {
@@ -52,6 +53,182 @@
     }
   ],
   "articles": [
+    {
+      "id": "7ce2cf044880",
+      "title": "让人类经验成为灵巧手的训练教材：清华、生数科技推出DexWAM",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-23T14:09:00+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23-10",
+      "path": "data/news/2026-12-23/jiqizhixin-让人类经验成为灵巧手的训练教材：清华、生数科技推出DexWA-7ce2cf.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/jiqizhixin-让人类经验成为灵巧手的训练教材：清华、生数科技推出DexWA-7ce2cf.md"
+    },
+    {
+      "id": "f57809c1bcad",
+      "title": "当钢铁巨兽与人形机器人共享「大脑」：中联重科的物理AI解法",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-23T13:59:00+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23-9",
+      "path": "data/news/2026-12-23/jiqizhixin-当钢铁巨兽与人形机器人共享「大脑」：中联重科的物理AI解法-f57809.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/jiqizhixin-当钢铁巨兽与人形机器人共享「大脑」：中联重科的物理AI解法-f57809.md"
+    },
+    {
+      "id": "a11ef8816f29",
+      "title": "超越DeepInfer！生产实测吞吐提升26.2%，智子芯元开源DeepSeek × 昇腾950DT推理方案",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-23T13:50:00+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23-8",
+      "path": "data/news/2026-12-23/jiqizhixin-超越DeepInfer！生产实测吞吐提升26.2%，智子芯元-a11ef8.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/jiqizhixin-超越DeepInfer！生产实测吞吐提升26.2%，智子芯元-a11ef8.md"
+    },
+    {
+      "id": "831f9b917d2a",
+      "title": "中科类脑专访 | 每百万 Token 电费省三成，算电协同如何降低 AI 推理成本？",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-23T13:45:00+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23-7",
+      "path": "data/news/2026-12-23/jiqizhixin-中科类脑专访-每百万-Token-电费省三成，算电协同如何降-831f9b.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/jiqizhixin-中科类脑专访-每百万-Token-电费省三成，算电协同如何降-831f9b.md"
+    },
+    {
+      "id": "3b3874280bb8",
+      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-23T13:39:19+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.qbitai.com/2026/12/518985.html",
+      "path": "data/news/2026-12-23/qbitai-英伟达物理仿真引擎底层，塞进了一位中国「冠军」-3b3874.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/qbitai-英伟达物理仿真引擎底层，塞进了一位中国「冠军」-3b3874.md"
+    },
+    {
+      "id": "cab61e0c8621",
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-23T13:21:23+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.qbitai.com/2026/12/518952.html",
+      "path": "data/news/2026-12-23/qbitai-AGI生命科学决战打响！国产125B模型多项评测超越GPT--cab61e.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/qbitai-AGI生命科学决战打响！国产125B模型多项评测超越GPT--cab61e.md"
+    },
+    {
+      "id": "09ade1ab9e38",
+      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-23T12:53:46+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.qbitai.com/2026/12/518946.html",
+      "path": "data/news/2026-12-23/qbitai-西湖大学用阿里AI研发帕金森新药-获FDA人体试验许可-09ade1.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/qbitai-西湖大学用阿里AI研发帕金森新药-获FDA人体试验许可-09ade1.md"
+    },
+    {
+      "id": "e85eae8dfa45",
+      "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-23T12:46:10+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.qbitai.com/2026/12/518942.html",
+      "path": "data/news/2026-12-23/qbitai-摩尔线程MDC-2026即将开幕：S6000冲刺十万卡训练，-e85eae.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/qbitai-摩尔线程MDC-2026即将开幕：S6000冲刺十万卡训练，-e85eae.md"
+    },
+    {
+      "id": "8bc500945532",
+      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-23T11:40:00+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23-6",
+      "path": "data/news/2026-12-23/jiqizhixin-西湖大学用阿里AI研发帕金森新药-获FDA人体试验许可-8bc500.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/jiqizhixin-西湖大学用阿里AI研发帕金森新药-获FDA人体试验许可-8bc500.md"
+    },
+    {
+      "id": "f51014414a0f",
+      "title": "4B SOTA机器人智能体（RUA）：低成本训练，27B级性能",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-23T11:08:00+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23-5",
+      "path": "data/news/2026-12-23/jiqizhixin-4B-SOTA机器人智能体（RUA）：低成本训练，27B级性-f51014.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/jiqizhixin-4B-SOTA机器人智能体（RUA）：低成本训练，27B级性-f51014.md"
+    },
+    {
+      "id": "5ee581602ea0",
+      "title": "顶级模型全部失效！亿万级暗数据底座DarkChem，真实实验跑出Scaling Law",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-23T10:59:00+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23-4",
+      "path": "data/news/2026-12-23/jiqizhixin-顶级模型全部失效！亿万级暗数据底座DarkChem，真实实验-5ee581.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/jiqizhixin-顶级模型全部失效！亿万级暗数据底座DarkChem，真实实验-5ee581.md"
+    },
+    {
+      "id": "7a7e1de5ab8f",
+      "title": "不用教师、一步采样也能跑RL：DiffusionPOND像「胡萝卜钓竿」牵引少步扩散模型自我进化",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-23T10:43:00+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23-3",
+      "path": "data/news/2026-12-23/jiqizhixin-不用教师、一步采样也能跑RL：DiffusionPOND像「-7a7e1d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/jiqizhixin-不用教师、一步采样也能跑RL：DiffusionPOND像「-7a7e1d.md"
+    },
+    {
+      "id": "25ec41eee23b",
+      "title": "刚刚，OpenAI自曝：叫停万级Agent实验，3个月内41次暂停模型输出",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-23T10:29:00+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23-2",
+      "path": "data/news/2026-12-23/jiqizhixin-刚刚，OpenAI自曝：叫停万级Agent实验，3个月内41-25ec41.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/jiqizhixin-刚刚，OpenAI自曝：叫停万级Agent实验，3个月内41-25ec41.md"
+    },
+    {
+      "id": "c74324b15753",
+      "title": "中科慧思 Hyperhands 联合科研团队取得视触觉传感技术突破，筑牢灵巧手精细化作业核心底座",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-23T10:22:00+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23",
+      "path": "data/news/2026-12-23/jiqizhixin-中科慧思-Hyperhands-联合科研团队取得视触觉传感技-c74324.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/jiqizhixin-中科慧思-Hyperhands-联合科研团队取得视触觉传感技-c74324.md"
+    },
+    {
+      "id": "e161351a57f5",
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-23T08:07:51+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.qbitai.com/2026/12/518900.html",
+      "path": "data/news/2026-12-23/qbitai-奇点已至！刚刚，Claude-Code之父发表长文：人类只剩-e16135.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/qbitai-奇点已至！刚刚，Claude-Code之父发表长文：人类只剩-e16135.md"
+    },
+    {
+      "id": "38b445db8562",
+      "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-23T07:38:47+08:00",
+      "published_date": "2026-12-23",
+      "url": "https://www.qbitai.com/2026/12/518892.html",
+      "path": "data/news/2026-12-23/qbitai-马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞-38b445.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-23/qbitai-马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞-38b445.md"
+    },
     {
       "id": "32f097ffb203",
       "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
