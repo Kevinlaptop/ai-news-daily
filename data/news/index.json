@@ -1,13 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T19:30:47+00:00",
-  "article_count": 543,
+  "generated_at": "2026-12-24T07:12:03+00:00",
+  "article_count": 550,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
   },
   "counts_by_date": {
+    "2026-12-24": 7,
     "2026-12-23": 24,
     "2026-12-22": 32,
     "2026-12-21": 20,
@@ -37,8 +38,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "qbitai": 220,
-    "jiqizhixin": 323
+    "jiqizhixin": 328,
+    "qbitai": 222
   },
   "sources": [
     {
@@ -53,6 +54,83 @@
     }
   ],
   "articles": [
+    {
+      "id": "b8fc5661c495",
+      "title": "Google用多智能体与正向模拟拆分子，拓扑相似度可达0.98",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-24T14:45:00+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-24-5",
+      "path": "data/news/2026-12-24/jiqizhixin-Google用多智能体与正向模拟拆分子，拓扑相似度可达0.9-b8fc56.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/jiqizhixin-Google用多智能体与正向模拟拆分子，拓扑相似度可达0.9-b8fc56.md"
+    },
+    {
+      "id": "f1f50d7a8186",
+      "title": "GPT-6.3看得更省，Skydive反应更快，这个开源模型两件事一起做了",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-24T14:38:00+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-24-4",
+      "path": "data/news/2026-12-24/jiqizhixin-GPT-6.3看得更省，Skydive反应更快，这个开源模型-f1f50d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/jiqizhixin-GPT-6.3看得更省，Skydive反应更快，这个开源模型-f1f50d.md"
+    },
+    {
+      "id": "aa3bc87d1f18",
+      "title": "跨维物理AI引擎抹平大模型性能代差，国产开源轻量模型比肩GPT-6 Astra",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-24T14:27:00+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-24-3",
+      "path": "data/news/2026-12-24/jiqizhixin-跨维物理AI引擎抹平大模型性能代差，国产开源轻量模型比肩GP-aa3bc8.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/jiqizhixin-跨维物理AI引擎抹平大模型性能代差，国产开源轻量模型比肩GP-aa3bc8.md"
+    },
+    {
+      "id": "1fbe0e65ce8c",
+      "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-24T12:46:27+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.qbitai.com/2026/12/519165.html",
+      "path": "data/news/2026-12-24/qbitai-接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所-1fbe0e.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/qbitai-接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所-1fbe0e.md"
+    },
+    {
+      "id": "8d97d5c9c9ee",
+      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-24T12:05:53+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.qbitai.com/2026/12/519077.html",
+      "path": "data/news/2026-12-24/qbitai-告别文档苦力！智能体接手用例编写，工程师回归实车测试-8d97d5.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/qbitai-告别文档苦力！智能体接手用例编写，工程师回归实车测试-8d97d5.md"
+    },
+    {
+      "id": "e6706eb0038a",
+      "title": "量子纠错也要「抢时间」：合肥国家实验室等提出微秒级并行解码方案",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-24T10:35:00+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-24-2",
+      "path": "data/news/2026-12-24/jiqizhixin-量子纠错也要「抢时间」：合肥国家实验室等提出微秒级并行解码方-e6706e.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/jiqizhixin-量子纠错也要「抢时间」：合肥国家实验室等提出微秒级并行解码方-e6706e.md"
+    },
+    {
+      "id": "16a5f399d4ab",
+      "title": "让模型在太空执行任务：“云尖沐曦号”背后的国产GPU实践",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-24T10:30:00+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-24",
+      "path": "data/news/2026-12-24/jiqizhixin-让模型在太空执行任务：“云尖沐曦号”背后的国产GPU实践-16a5f3.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/jiqizhixin-让模型在太空执行任务：“云尖沐曦号”背后的国产GPU实践-16a5f3.md"
+    },
     {
       "id": "4f3d1b468500",
       "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
