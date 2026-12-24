@@ -1,14 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T07:12:03+00:00",
-  "article_count": 550,
+  "generated_at": "2026-12-24T19:27:43+00:00",
+  "article_count": 563,
   "date_range": {
     "from": "2026-11-27",
     "to": "2026-12-24"
   },
   "counts_by_date": {
-    "2026-12-24": 7,
+    "2026-12-24": 20,
     "2026-12-23": 24,
     "2026-12-22": 32,
     "2026-12-21": 20,
@@ -38,8 +38,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 328,
-    "qbitai": 222
+    "jiqizhixin": 334,
+    "qbitai": 229
   },
   "sources": [
     {
@@ -54,6 +54,149 @@
     }
   ],
   "articles": [
+    {
+      "id": "cab32ea61e95",
+      "title": "DeepSeek Harness首次被形式化验证！Agent微内核vHarness来了",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-24T22:43:00+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-24-11",
+      "path": "data/news/2026-12-24/jiqizhixin-DeepSeek-Harness首次被形式化验证！Agent-cab32e.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/jiqizhixin-DeepSeek-Harness首次被形式化验证！Agent-cab32e.md"
+    },
+    {
+      "id": "f2da2761bea7",
+      "title": "面壁智能MiniCPM-o 5.5亮相，全双工AI迈入原生智能体时代",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-24T22:35:00+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-24-10",
+      "path": "data/news/2026-12-24/jiqizhixin-面壁智能MiniCPM-o-5.5亮相，全双工AI迈入原生智-f2da27.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/jiqizhixin-面壁智能MiniCPM-o-5.5亮相，全双工AI迈入原生智-f2da27.md"
+    },
+    {
+      "id": "203f54f22471",
+      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-24T18:35:52+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.qbitai.com/2026/12/519330.html",
+      "path": "data/news/2026-12-24/qbitai-芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗-203f54.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/qbitai-芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗-203f54.md"
+    },
+    {
+      "id": "7250fe0ac9e4",
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-24T17:46:28+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.qbitai.com/2026/12/519324.html",
+      "path": "data/news/2026-12-24/qbitai-全球第一！国产AI打破新药结构预测天花板，首选成功率达82%-7250fe.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/qbitai-全球第一！国产AI打破新药结构预测天花板，首选成功率达82%-7250fe.md"
+    },
+    {
+      "id": "d23df77e63c0",
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-24T17:07:01+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.qbitai.com/2026/12/519301.html",
+      "path": "data/news/2026-12-24/qbitai-AI4S卷起主观能动性！北大系团队推出科研Personal--d23df7.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/qbitai-AI4S卷起主观能动性！北大系团队推出科研Personal--d23df7.md"
+    },
+    {
+      "id": "9b93ad691671",
+      "title": "全球安全与密码学顶会论文数量公布，蚂蚁集团位列中国第一，世界第三",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-24T16:42:00+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-24-9",
+      "path": "data/news/2026-12-24/jiqizhixin-全球安全与密码学顶会论文数量公布，蚂蚁集团位列中国第一，世界-9b93ad.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/jiqizhixin-全球安全与密码学顶会论文数量公布，蚂蚁集团位列中国第一，世界-9b93ad.md"
+    },
+    {
+      "id": "22c0cba419bb",
+      "title": "让大模型像手风琴一样伸缩，清华开源Loop Transformer新架构",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-24T16:37:00+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-24-8",
+      "path": "data/news/2026-12-24/jiqizhixin-让大模型像手风琴一样伸缩，清华开源Loop-Transfor-22c0cb.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/jiqizhixin-让大模型像手风琴一样伸缩，清华开源Loop-Transfor-22c0cb.md"
+    },
+    {
+      "id": "e1c2456f3822",
+      "title": "国产GPU最值得冲的大会！摩尔线程MDC将亮出「训练」与「光追」两张王牌",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-24T16:22:00+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-24-7",
+      "path": "data/news/2026-12-24/jiqizhixin-国产GPU最值得冲的大会！摩尔线程MDC将亮出「训练」与「光-e1c245.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/jiqizhixin-国产GPU最值得冲的大会！摩尔线程MDC将亮出「训练」与「光-e1c245.md"
+    },
+    {
+      "id": "4083b00d3a35",
+      "title": "国产具身Harness出手，DeepSeek仿真成绩反超GPT-6 Astra",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-24T16:18:00+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-24-6",
+      "path": "data/news/2026-12-24/jiqizhixin-国产具身Harness出手，DeepSeek仿真成绩反超GP-4083b0.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/jiqizhixin-国产具身Harness出手，DeepSeek仿真成绩反超GP-4083b0.md"
+    },
+    {
+      "id": "dfdc7d5d549d",
+      "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-24T16:09:12+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.qbitai.com/2026/12/519293.html",
+      "path": "data/news/2026-12-24/qbitai-马斯克改写Robotaxi游戏规则！特斯拉Cybercab开-dfdc7d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/qbitai-马斯克改写Robotaxi游戏规则！特斯拉Cybercab开-dfdc7d.md"
+    },
+    {
+      "id": "e287f8f9762f",
+      "title": "Claude Code之父自曝已告别命令行",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-24T15:39:15+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.qbitai.com/2026/12/519147.html",
+      "path": "data/news/2026-12-24/qbitai-Claude-Code之父自曝已告别命令行-e287f8.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/qbitai-Claude-Code之父自曝已告别命令行-e287f8.md"
+    },
+    {
+      "id": "91e03c4b1a47",
+      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-24T14:59:29+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.qbitai.com/2026/12/519232.html",
+      "path": "data/news/2026-12-24/qbitai-OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体-91e03c.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/qbitai-OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体-91e03c.md"
+    },
+    {
+      "id": "b7a683f6df02",
+      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-24T14:45:06+08:00",
+      "published_date": "2026-12-24",
+      "url": "https://www.qbitai.com/2026/12/519214.html",
+      "path": "data/news/2026-12-24/qbitai-谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？-b7a683.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-24/qbitai-谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？-b7a683.md"
+    },
     {
       "id": "b8fc5661c495",
       "title": "Google用多智能体与正向模拟拆分子，拓扑相似度可达0.98",
