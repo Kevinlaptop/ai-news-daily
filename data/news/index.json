@@ -1,13 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T19:27:43+00:00",
-  "article_count": 563,
+  "generated_at": "2026-12-25T07:31:01+00:00",
+  "article_count": 577,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
   },
   "counts_by_date": {
+    "2026-12-25": 14,
     "2026-12-24": 20,
     "2026-12-23": 24,
     "2026-12-22": 32,
@@ -38,8 +39,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 334,
-    "qbitai": 229
+    "qbitai": 234,
+    "jiqizhixin": 343
   },
   "sources": [
     {
@@ -54,6 +55,160 @@
     }
   ],
   "articles": [
+    {
+      "id": "f94ea086e32e",
+      "title": "罕见，马斯克刚收购了一家德国公司",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-25T14:46:15+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.qbitai.com/2026/12/519455.html",
+      "path": "data/news/2026-12-25/qbitai-罕见，马斯克刚收购了一家德国公司-f94ea0.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/qbitai-罕见，马斯克刚收购了一家德国公司-f94ea0.md"
+    },
+    {
+      "id": "99b32b84db0d",
+      "title": "从密集特征到紧凑隐空间，中科院、国防科大联合提出60Hz实时世界动作模型CoLa-WAM",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-25T14:32:00+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-25-9",
+      "path": "data/news/2026-12-25/jiqizhixin-从密集特征到紧凑隐空间，中科院、国防科大联合提出60Hz实时-99b32b.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/jiqizhixin-从密集特征到紧凑隐空间，中科院、国防科大联合提出60Hz实时-99b32b.md"
+    },
+    {
+      "id": "f91272095dd6",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-25T14:23:00+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-25-8",
+      "path": "data/news/2026-12-25/jiqizhixin-腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学-f91272.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/jiqizhixin-腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学-f91272.md"
+    },
+    {
+      "id": "886db417ffc3",
+      "title": "机器人如何跟上产线变化？走进三星RX Lab China",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-25T14:15:00+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-25-7",
+      "path": "data/news/2026-12-25/jiqizhixin-机器人如何跟上产线变化？走进三星RX-Lab-China-886db4.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/jiqizhixin-机器人如何跟上产线变化？走进三星RX-Lab-China-886db4.md"
+    },
+    {
+      "id": "f4666a7fe46f",
+      "title": "仅用开源数据打穿具身预训练，潜界开源Versal，给Agent一双听话的「手」",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-25T14:07:00+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-25-6",
+      "path": "data/news/2026-12-25/jiqizhixin-仅用开源数据打穿具身预训练，潜界开源Versal，给Agen-f4666a.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/jiqizhixin-仅用开源数据打穿具身预训练，潜界开源Versal，给Agen-f4666a.md"
+    },
+    {
+      "id": "30dc218e5319",
+      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-25T14:04:38+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.qbitai.com/2026/12/519436.html",
+      "path": "data/news/2026-12-25/qbitai-腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent-30dc21.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/qbitai-腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent-30dc21.md"
+    },
+    {
+      "id": "773b3fd0ac60",
+      "title": "一根管线装下 31 条通道，合肥企业为「人造太阳」降温",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-25T14:00:00+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-25-5",
+      "path": "data/news/2026-12-25/jiqizhixin-一根管线装下-31-条通道，合肥企业为「人造太阳」降温-773b3f.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/jiqizhixin-一根管线装下-31-条通道，合肥企业为「人造太阳」降温-773b3f.md"
+    },
+    {
+      "id": "152991c09f64",
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-25T11:44:33+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.qbitai.com/2026/12/519396.html",
+      "path": "data/news/2026-12-25/qbitai-范式智能PhanthyMotus接入4B端侧Planner--152991.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/qbitai-范式智能PhanthyMotus接入4B端侧Planner--152991.md"
+    },
+    {
+      "id": "d0141b3d37f7",
+      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-25T11:37:53+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.qbitai.com/2026/12/519374.html",
+      "path": "data/news/2026-12-25/qbitai-语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打-d0141b.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/qbitai-语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打-d0141b.md"
+    },
+    {
+      "id": "7bafe54c792e",
+      "title": "扔掉显式3D反倒更准？仅650卡时，TAMU联合斯坦福把相机控制精准到每一帧",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-25T11:17:00+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-25-4",
+      "path": "data/news/2026-12-25/jiqizhixin-扔掉显式3D反倒更准？仅650卡时，TAMU联合斯坦福把相机-7bafe5.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/jiqizhixin-扔掉显式3D反倒更准？仅650卡时，TAMU联合斯坦福把相机-7bafe5.md"
+    },
+    {
+      "id": "9bad7e51bbf4",
+      "title": "OpenAI智能体，自己创造了中国武侠世界，还结婚生子，有点吓人",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-25T11:10:00+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-25-3",
+      "path": "data/news/2026-12-25/jiqizhixin-OpenAI智能体，自己创造了中国武侠世界，还结婚生子，有点-9bad7e.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/jiqizhixin-OpenAI智能体，自己创造了中国武侠世界，还结婚生子，有点-9bad7e.md"
+    },
+    {
+      "id": "c5e468b874f6",
+      "title": "AAAI 2027｜浙大提出Scene-Designer：让AI不只会建场景，还能懂设计！",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-25T10:56:00+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-25-2",
+      "path": "data/news/2026-12-25/jiqizhixin-AAAI-2027｜浙大提出Scene-Designer：让-c5e468.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/jiqizhixin-AAAI-2027｜浙大提出Scene-Designer：让-c5e468.md"
+    },
+    {
+      "id": "55ad239c9240",
+      "title": "Claude Code之父又来教大家用AI了",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-25T10:49:00+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-25",
+      "path": "data/news/2026-12-25/jiqizhixin-Claude-Code之父又来教大家用AI了-55ad23.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/jiqizhixin-Claude-Code之父又来教大家用AI了-55ad23.md"
+    },
+    {
+      "id": "3ce1e1fb6adb",
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-25T09:13:15+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.qbitai.com/2026/12/519354.html",
+      "path": "data/news/2026-12-25/qbitai-OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科-3ce1e1.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/qbitai-OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科-3ce1e1.md"
+    },
     {
       "id": "cab32ea61e95",
       "title": "DeepSeek Harness首次被形式化验证！Agent微内核vHarness来了",
