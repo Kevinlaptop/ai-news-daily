@@ -1,14 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T07:31:01+00:00",
-  "article_count": 577,
+  "generated_at": "2026-12-25T19:15:22+00:00",
+  "article_count": 585,
   "date_range": {
     "from": "2026-11-27",
     "to": "2026-12-25"
   },
   "counts_by_date": {
-    "2026-12-25": 14,
+    "2026-12-25": 22,
     "2026-12-24": 20,
     "2026-12-23": 24,
     "2026-12-22": 32,
@@ -39,8 +39,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "qbitai": 234,
-    "jiqizhixin": 343
+    "jiqizhixin": 348,
+    "qbitai": 237
   },
   "sources": [
     {
@@ -55,6 +55,94 @@
     }
   ],
   "articles": [
+    {
+      "id": "c848174e2c00",
+      "title": "少年锋芒，星光汇聚｜2026云程奖颁奖典礼暨云程After Party举行",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-25T19:14:00+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-25-14",
+      "path": "data/news/2026-12-25/jiqizhixin-少年锋芒，星光汇聚｜2026云程奖颁奖典礼暨云程After--c84817.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/jiqizhixin-少年锋芒，星光汇聚｜2026云程奖颁奖典礼暨云程After--c84817.md"
+    },
+    {
+      "id": "27bdb3e74b9f",
+      "title": "正在定义下一代AI的30位在校生｜2026云程奖获奖人揭晓",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-25T19:11:00+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-25-13",
+      "path": "data/news/2026-12-25/jiqizhixin-正在定义下一代AI的30位在校生｜2026云程奖获奖人揭晓-27bdb3.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/jiqizhixin-正在定义下一代AI的30位在校生｜2026云程奖获奖人揭晓-27bdb3.md"
+    },
+    {
+      "id": "d34af6c95a62",
+      "title": "从修复骨骼到制造芯片，大卫・贝克团队探索AI设计蛋白质引导矿物生长",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-25T19:05:00+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-25-12",
+      "path": "data/news/2026-12-25/jiqizhixin-从修复骨骼到制造芯片，大卫・贝克团队探索AI设计蛋白质引导矿-d34af6.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/jiqizhixin-从修复骨骼到制造芯片，大卫・贝克团队探索AI设计蛋白质引导矿-d34af6.md"
+    },
+    {
+      "id": "45ef392523b1",
+      "title": "开源版李飞飞Atlas？清华哈工大ArgsWorld让自回归扩散世界模型告别纯视频，直接生成3DGS资产⁠",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-25T18:48:00+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-25-11",
+      "path": "data/news/2026-12-25/jiqizhixin-开源版李飞飞Atlas？清华哈工大ArgsWorld让自回归-45ef39.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/jiqizhixin-开源版李飞飞Atlas？清华哈工大ArgsWorld让自回归-45ef39.md"
+    },
+    {
+      "id": "38c2040ede2b",
+      "title": "AI音乐开始「精装修」了！阿里HappyShrimp 2.0实测",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-25T18:41:00+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-25-10",
+      "path": "data/news/2026-12-25/jiqizhixin-AI音乐开始「精装修」了！阿里HappyShrimp-2.0-38c204.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/jiqizhixin-AI音乐开始「精装修」了！阿里HappyShrimp-2.0-38c204.md"
+    },
+    {
+      "id": "a63f6d43c1a7",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-25T15:33:54+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "path": "data/news/2026-12-25/qbitai-腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学-a63f6d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/qbitai-腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学-a63f6d.md"
+    },
+    {
+      "id": "8f8255aa3ed9",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-25T15:27:55+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "path": "data/news/2026-12-25/qbitai-卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工-8f8255.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/qbitai-卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工-8f8255.md"
+    },
+    {
+      "id": "3590d23df602",
+      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-25T15:24:56+08:00",
+      "published_date": "2026-12-25",
+      "url": "https://www.qbitai.com/2026/12/519467.html",
+      "path": "data/news/2026-12-25/qbitai-谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了-3590d2.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-25/qbitai-谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了-3590d2.md"
+    },
     {
       "id": "f94ea086e32e",
       "title": "罕见，马斯克刚收购了一家德国公司",
