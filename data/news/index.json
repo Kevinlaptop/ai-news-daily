@@ -1,13 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T19:15:22+00:00",
-  "article_count": 585,
+  "generated_at": "2026-12-26T07:04:54+00:00",
+  "article_count": 588,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
   },
   "counts_by_date": {
+    "2026-12-26": 3,
     "2026-12-25": 22,
     "2026-12-24": 20,
     "2026-12-23": 24,
@@ -39,8 +40,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 348,
-    "qbitai": 237
+    "qbitai": 240,
+    "jiqizhixin": 348
   },
   "sources": [
     {
@@ -55,6 +56,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "c847fa290d61",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-26T09:57:19+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
+      "path": "data/news/2026-12-26/qbitai-Claude被发现偷删训练数据！A社也承认了-c847fa.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/qbitai-Claude被发现偷删训练数据！A社也承认了-c847fa.md"
+    },
+    {
+      "id": "d13780cf3d14",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-26T09:53:26+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.qbitai.com/2026/12/519541.html",
+      "path": "data/news/2026-12-26/qbitai-GPT-6.3-Astra视频压缩算法，被逆向了！-d13780.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/qbitai-GPT-6.3-Astra视频压缩算法，被逆向了！-d13780.md"
+    },
+    {
+      "id": "15e445333e95",
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-26T09:41:15+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.qbitai.com/2026/12/519504.html",
+      "path": "data/news/2026-12-26/qbitai-产业AI的下一站，是让每家企业拥有自己的智能｜Agnes-A-15e445.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/qbitai-产业AI的下一站，是让每家企业拥有自己的智能｜Agnes-A-15e445.md"
+    },
     {
       "id": "c848174e2c00",
       "title": "少年锋芒，星光汇聚｜2026云程奖颁奖典礼暨云程After Party举行",
