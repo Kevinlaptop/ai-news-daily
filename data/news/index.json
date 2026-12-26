@@ -1,14 +1,15 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T07:04:54+00:00",
-  "article_count": 588,
+  "generated_at": "2026-12-26T17:57:52+00:00",
+  "article_count": 600,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-26"
+    "to": "2026-12-27"
   },
   "counts_by_date": {
-    "2026-12-26": 3,
+    "2026-12-27": 1,
+    "2026-12-26": 14,
     "2026-12-25": 22,
     "2026-12-24": 20,
     "2026-12-23": 24,
@@ -40,8 +41,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "qbitai": 240,
-    "jiqizhixin": 348
+    "jiqizhixin": 357,
+    "qbitai": 243
   },
   "sources": [
     {
@@ -56,6 +57,138 @@
     }
   ],
   "articles": [
+    {
+      "id": "5aa1be4166c2",
+      "title": "超1亿元种子轮融资，Biowings押注AI蛋白质工程创新药",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-27T00:01:00+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-27",
+      "path": "data/news/2026-12-27/jiqizhixin-超1亿元种子轮融资，Biowings押注AI蛋白质工程创新药-5aa1be.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/jiqizhixin-超1亿元种子轮融资，Biowings押注AI蛋白质工程创新药-5aa1be.md"
+    },
+    {
+      "id": "5aeec4004a4c",
+      "title": "OpenAI翁家翌：Astra 6.3手搓AI，代码击败神经网络",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-26T23:58:00+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-26-8",
+      "path": "data/news/2026-12-26/jiqizhixin-OpenAI翁家翌：Astra-6.3手搓AI，代码击败神经-5aeec4.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/jiqizhixin-OpenAI翁家翌：Astra-6.3手搓AI，代码击败神经-5aeec4.md"
+    },
+    {
+      "id": "b25a54606bd7",
+      "title": "不走Sora老路，OpenAI让GPT-Ada直接创造世界",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-26T18:57:00+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-26-7",
+      "path": "data/news/2026-12-26/jiqizhixin-不走Sora老路，OpenAI让GPT-Ada直接创造世界-b25a54.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/jiqizhixin-不走Sora老路，OpenAI让GPT-Ada直接创造世界-b25a54.md"
+    },
+    {
+      "id": "b3cb38d74fe7",
+      "title": "MirrorLife｜人和机器人住进同一栋别墅",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-26T18:48:00+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-26-6",
+      "path": "data/news/2026-12-26/jiqizhixin-MirrorLife｜人和机器人住进同一栋别墅-b3cb38.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/jiqizhixin-MirrorLife｜人和机器人住进同一栋别墅-b3cb38.md"
+    },
+    {
+      "id": "b9ff103580f6",
+      "title": "只用20小时机器人数据，就能完成未见任务的泛化以及细粒度的指令跟随？字节跳动Seed、清华等提出VTA",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-26T18:33:00+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-26-5",
+      "path": "data/news/2026-12-26/jiqizhixin-只用20小时机器人数据，就能完成未见任务的泛化以及细粒度的指-b9ff10.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/jiqizhixin-只用20小时机器人数据，就能完成未见任务的泛化以及细粒度的指-b9ff10.md"
+    },
+    {
+      "id": "a3c38c8fd257",
+      "title": "AI Agent有自己的操作系统了，连屏幕都能按需生成",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-26T18:18:00+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-26-4",
+      "path": "data/news/2026-12-26/jiqizhixin-AI-Agent有自己的操作系统了，连屏幕都能按需生成-a3c38c.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/jiqizhixin-AI-Agent有自己的操作系统了，连屏幕都能按需生成-a3c38c.md"
+    },
+    {
+      "id": "1b32b25aa5d8",
+      "title": "冲进全球第一梯队的元宝搜索，到底有多能打？",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-26T18:13:00+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-26-3",
+      "path": "data/news/2026-12-26/jiqizhixin-冲进全球第一梯队的元宝搜索，到底有多能打？-1b32b2.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/jiqizhixin-冲进全球第一梯队的元宝搜索，到底有多能打？-1b32b2.md"
+    },
+    {
+      "id": "b06c1268dc4d",
+      "title": "AAAI 2027 Oral｜SCOT：从Token竞争重新思考大模型解码",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-26T18:02:00+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-26-2",
+      "path": "data/news/2026-12-26/jiqizhixin-AAAI-2027-Oral｜SCOT：从Token竞争重新-b06c12.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/jiqizhixin-AAAI-2027-Oral｜SCOT：从Token竞争重新-b06c12.md"
+    },
+    {
+      "id": "259814bc91b8",
+      "title": "Claude擅自删除蛋白质数据，斯坦福博士生怒了",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-26T17:57:00+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-26",
+      "path": "data/news/2026-12-26/jiqizhixin-Claude擅自删除蛋白质数据，斯坦福博士生怒了-259814.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/jiqizhixin-Claude擅自删除蛋白质数据，斯坦福博士生怒了-259814.md"
+    },
+    {
+      "id": "4e7bf332ff97",
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-26T14:31:51+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.qbitai.com/2026/12/519664.html",
+      "path": "data/news/2026-12-26/qbitai-让RSI告别盲目试错，openJiuwen让你的轨迹能归因、-4e7bf3.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/qbitai-让RSI告别盲目试错，openJiuwen让你的轨迹能归因、-4e7bf3.md"
+    },
+    {
+      "id": "2dd57b3e56cf",
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-26T14:25:13+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "path": "data/news/2026-12-26/qbitai-“2027年AI+芯片会像Vibe-Coding一样爆发”--2dd57b.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/qbitai-“2027年AI+芯片会像Vibe-Coding一样爆发”--2dd57b.md"
+    },
+    {
+      "id": "229848f6663e",
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-26T14:14:29+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "path": "data/news/2026-12-26/qbitai-千次才5元！DeepSeek开放图片搜索API-229848.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/qbitai-千次才5元！DeepSeek开放图片搜索API-229848.md"
+    },
     {
       "id": "c847fa290d61",
       "title": "Claude被发现偷删训练数据！A社也承认了",
