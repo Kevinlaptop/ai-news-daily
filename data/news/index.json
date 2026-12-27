@@ -1,14 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T17:57:52+00:00",
-  "article_count": 600,
+  "generated_at": "2026-12-27T06:58:17+00:00",
+  "article_count": 603,
   "date_range": {
     "from": "2026-11-27",
     "to": "2026-12-27"
   },
   "counts_by_date": {
-    "2026-12-27": 1,
+    "2026-12-27": 4,
     "2026-12-26": 14,
     "2026-12-25": 22,
     "2026-12-24": 20,
@@ -41,7 +41,7 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 357,
+    "jiqizhixin": 360,
     "qbitai": 243
   },
   "sources": [
@@ -57,6 +57,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "d96cb1169ea5",
+      "title": "十年内用AI攻克所有疾病？一家中国AI制药公司的解题思路",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-27T14:57:00+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-27-4",
+      "path": "data/news/2026-12-27/jiqizhixin-十年内用AI攻克所有疾病？一家中国AI制药公司的解题思路-d96cb1.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/jiqizhixin-十年内用AI攻克所有疾病？一家中国AI制药公司的解题思路-d96cb1.md"
+    },
+    {
+      "id": "239babaaaae7",
+      "title": "AI Agent接管世界生成！Noiz AI、港科大RSI世界模型框架AuraWorld来了",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-27T14:49:00+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-27-3",
+      "path": "data/news/2026-12-27/jiqizhixin-AI-Agent接管世界生成！Noiz-AI、港科大RSI世-239bab.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/jiqizhixin-AI-Agent接管世界生成！Noiz-AI、港科大RSI世-239bab.md"
+    },
+    {
+      "id": "d97bfa74d3fe",
+      "title": "只有6%企业靠AI赚到钱，千问办公凭什么破局？",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-27T14:43:00+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-27-2",
+      "path": "data/news/2026-12-27/jiqizhixin-只有6%企业靠AI赚到钱，千问办公凭什么破局？-d97bfa.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/jiqizhixin-只有6%企业靠AI赚到钱，千问办公凭什么破局？-d97bfa.md"
+    },
     {
       "id": "5aa1be4166c2",
       "title": "超1亿元种子轮融资，Biowings押注AI蛋白质工程创新药",
