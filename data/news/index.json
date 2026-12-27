@@ -1,15 +1,15 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T06:58:17+00:00",
-  "article_count": 603,
+  "generated_at": "2026-12-27T18:24:48+00:00",
+  "article_count": 616,
   "date_range": {
     "from": "2026-11-27",
     "to": "2026-12-27"
   },
   "counts_by_date": {
-    "2026-12-27": 4,
-    "2026-12-26": 14,
+    "2026-12-27": 13,
+    "2026-12-26": 18,
     "2026-12-25": 22,
     "2026-12-24": 20,
     "2026-12-23": 24,
@@ -41,8 +41,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 360,
-    "qbitai": 243
+    "jiqizhixin": 365,
+    "qbitai": 251
   },
   "sources": [
     {
@@ -57,6 +57,61 @@
     }
   ],
   "articles": [
+    {
+      "id": "75a58076b384",
+      "title": "2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-27T20:58:00+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-27-9",
+      "path": "data/news/2026-12-27/jiqizhixin-2027-AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁-75a580.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/jiqizhixin-2027-AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁-75a580.md"
+    },
+    {
+      "id": "20603ff1ba4d",
+      "title": "从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-27T16:06:00+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-27-8",
+      "path": "data/news/2026-12-27/jiqizhixin-从CUA到RUA，清华×流形空间-Phycoder-如何让大-20603f.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/jiqizhixin-从CUA到RUA，清华×流形空间-Phycoder-如何让大-20603f.md"
+    },
+    {
+      "id": "ec8e74867163",
+      "title": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-27T15:59:00+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-27-7",
+      "path": "data/news/2026-12-27/jiqizhixin-Anthropic工程师：做开源模型的人，根本不相信超级智能-ec8e74.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/jiqizhixin-Anthropic工程师：做开源模型的人，根本不相信超级智能-ec8e74.md"
+    },
+    {
+      "id": "43196d3a638f",
+      "title": "一条Rollout就够了，多模态OPD提速11.5倍，性能反超在线蒸馏",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-27T15:48:00+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-27-6",
+      "path": "data/news/2026-12-27/jiqizhixin-一条Rollout就够了，多模态OPD提速11.5倍，性能反-43196d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/jiqizhixin-一条Rollout就够了，多模态OPD提速11.5倍，性能反-43196d.md"
+    },
+    {
+      "id": "7a005b41dbc6",
+      "title": "通用杀死具身？看看Pi创始人怎么说",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-27T15:01:00+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-27-5",
+      "path": "data/news/2026-12-27/jiqizhixin-通用杀死具身？看看Pi创始人怎么说-7a005b.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/jiqizhixin-通用杀死具身？看看Pi创始人怎么说-7a005b.md"
+    },
     {
       "id": "d96cb1169ea5",
       "title": "十年内用AI攻克所有疾病？一家中国AI制药公司的解题思路",
@@ -91,6 +146,50 @@
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/jiqizhixin-只有6%企业靠AI赚到钱，千问办公凭什么破局？-d97bfa.md"
     },
     {
+      "id": "026135c38645",
+      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-27T12:35:02+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.qbitai.com/2026/12/519794.html",
+      "path": "data/news/2026-12-27/qbitai-模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了-026135.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/qbitai-模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了-026135.md"
+    },
+    {
+      "id": "0bd361b8b5ea",
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-27T12:32:38+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "path": "data/news/2026-12-27/qbitai-237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常-0bd361.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/qbitai-237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常-0bd361.md"
+    },
+    {
+      "id": "0c47152d6c8b",
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-27T10:20:08+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.qbitai.com/2026/12/519770.html",
+      "path": "data/news/2026-12-27/qbitai-暴论！Claude-Code之父：多Agent没涌现，RAG-0c4715.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/qbitai-暴论！Claude-Code之父：多Agent没涌现，RAG-0c4715.md"
+    },
+    {
+      "id": "ddf377e7c25d",
+      "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-27T10:15:14+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.qbitai.com/2026/12/519757.html",
+      "path": "data/news/2026-12-27/qbitai-原来OpenAI找到了数学猜想的万能钥匙！-ddf377.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/qbitai-原来OpenAI找到了数学猜想的万能钥匙！-ddf377.md"
+    },
+    {
       "id": "5aa1be4166c2",
       "title": "超1亿元种子轮融资，Biowings押注AI蛋白质工程创新药",
       "source_id": "jiqizhixin",
@@ -111,6 +210,28 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-26-8",
       "path": "data/news/2026-12-26/jiqizhixin-OpenAI翁家翌：Astra-6.3手搓AI，代码击败神经-5aeec4.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/jiqizhixin-OpenAI翁家翌：Astra-6.3手搓AI，代码击败神经-5aeec4.md"
+    },
+    {
+      "id": "91e4af790948",
+      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-26T21:50:45+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.qbitai.com/2026/12/519737.html",
+      "path": "data/news/2026-12-26/qbitai-旧时代密码告危，量子计算创业投资已经抢起来了-91e4af.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/qbitai-旧时代密码告危，量子计算创业投资已经抢起来了-91e4af.md"
+    },
+    {
+      "id": "c925bd0f3222",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-26T19:41:30+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.qbitai.com/2026/12/519715.html",
+      "path": "data/news/2026-12-26/qbitai-蚂蚁百灵发布-Ling-3.3-flash：参数规模不变，智-c925bd.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/qbitai-蚂蚁百灵发布-Ling-3.3-flash：参数规模不变，智-c925bd.md"
     },
     {
       "id": "b25a54606bd7",
@@ -188,6 +309,28 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-26",
       "path": "data/news/2026-12-26/jiqizhixin-Claude擅自删除蛋白质数据，斯坦福博士生怒了-259814.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/jiqizhixin-Claude擅自删除蛋白质数据，斯坦福博士生怒了-259814.md"
+    },
+    {
+      "id": "3fff20c03745",
+      "title": "OpenAI要办学校了，年薪270万招六边形校长",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-26T14:43:31+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.qbitai.com/2026/12/519708.html",
+      "path": "data/news/2026-12-26/qbitai-OpenAI要办学校了，年薪270万招六边形校长-3fff20.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/qbitai-OpenAI要办学校了，年薪270万招六边形校长-3fff20.md"
+    },
+    {
+      "id": "a42a2743e11d",
+      "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-26T14:40:41+08:00",
+      "published_date": "2026-12-26",
+      "url": "https://www.qbitai.com/2026/12/519693.html",
+      "path": "data/news/2026-12-26/qbitai-下一代Agent想要打开世界的大门？得需要这把钥匙！-a42a27.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-26/qbitai-下一代Agent想要打开世界的大门？得需要这把钥匙！-a42a27.md"
     },
     {
       "id": "4e7bf332ff97",
