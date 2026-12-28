@@ -1,14 +1,15 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T18:24:48+00:00",
-  "article_count": 616,
+  "generated_at": "2026-12-28T07:52:56+00:00",
+  "article_count": 636,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
   },
   "counts_by_date": {
-    "2026-12-27": 13,
+    "2026-12-28": 16,
+    "2026-12-27": 17,
     "2026-12-26": 18,
     "2026-12-25": 22,
     "2026-12-24": 20,
@@ -41,8 +42,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 365,
-    "qbitai": 251
+    "qbitai": 260,
+    "jiqizhixin": 376
   },
   "sources": [
     {
@@ -58,6 +59,182 @@
   ],
   "articles": [
     {
+      "id": "ed6f12299513",
+      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-28T15:02:16+08:00",
+      "published_date": "2026-12-28",
+      "url": "https://www.qbitai.com/2026/12/519915.html",
+      "path": "data/news/2026-12-28/qbitai-openJiuwen-JiuwenRouter拿下模型路由双-ed6f12.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-28/qbitai-openJiuwen-JiuwenRouter拿下模型路由双-ed6f12.md"
+    },
+    {
+      "id": "a55ff02c2847",
+      "title": "海外媒体热议中国多尺度物理仿真平台，厘清智能白皮书引发全球关注",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-28T14:16:00+08:00",
+      "published_date": "2026-12-28",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-28-11",
+      "path": "data/news/2026-12-28/jiqizhixin-海外媒体热议中国多尺度物理仿真平台，厘清智能白皮书引发全球关-a55ff0.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-28/jiqizhixin-海外媒体热议中国多尺度物理仿真平台，厘清智能白皮书引发全球关-a55ff0.md"
+    },
+    {
+      "id": "256f11e8a4ca",
+      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-28T13:51:57+08:00",
+      "published_date": "2026-12-28",
+      "url": "https://www.qbitai.com/2026/12/519897.html",
+      "path": "data/news/2026-12-28/qbitai-MiniMax公开AI管家Bunny底层架构，一个窗口统筹2-256f11.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-28/qbitai-MiniMax公开AI管家Bunny底层架构，一个窗口统筹2-256f11.md"
+    },
+    {
+      "id": "36a98015acf4",
+      "title": "一道悬而未决近 40 年的几何难题，中科大团队用多 Agent 接力给出精确区间",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-28T13:49:00+08:00",
+      "published_date": "2026-12-28",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-28-10",
+      "path": "data/news/2026-12-28/jiqizhixin-一道悬而未决近-40-年的几何难题，中科大团队用多-Agen-36a980.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-28/jiqizhixin-一道悬而未决近-40-年的几何难题，中科大团队用多-Agen-36a980.md"
+    },
+    {
+      "id": "2f78dc52a611",
+      "title": "Mistral宣布成立科研团队Discovery，瞄准AI驱动的科学发现",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-28T13:02:00+08:00",
+      "published_date": "2026-12-28",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-28-9",
+      "path": "data/news/2026-12-28/jiqizhixin-Mistral宣布成立科研团队Discovery，瞄准AI驱-2f78dc.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-28/jiqizhixin-Mistral宣布成立科研团队Discovery，瞄准AI驱-2f78dc.md"
+    },
+    {
+      "id": "cabda22cb10b",
+      "title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-28T12:58:00+08:00",
+      "published_date": "2026-12-28",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-28-8",
+      "path": "data/news/2026-12-28/jiqizhixin-154字节就能做一个AI模型？仅三行代码，准确率高达95%-cabda2.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-28/jiqizhixin-154字节就能做一个AI模型？仅三行代码，准确率高达95%-cabda2.md"
+    },
+    {
+      "id": "df81ad174f96",
+      "title": "Agent越多，写代码反而越差？CoCoder找到更优分工方式",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-28T12:48:00+08:00",
+      "published_date": "2026-12-28",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-28-7",
+      "path": "data/news/2026-12-28/jiqizhixin-Agent越多，写代码反而越差？CoCoder找到更优分工方-df81ad.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-28/jiqizhixin-Agent越多，写代码反而越差？CoCoder找到更优分工方-df81ad.md"
+    },
+    {
+      "id": "64322ca235a7",
+      "title": "物理AI该Scale什么？通吃12大领域，物理仿真的「大一统」来了？",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-28T12:40:00+08:00",
+      "published_date": "2026-12-28",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-28-6",
+      "path": "data/news/2026-12-28/jiqizhixin-物理AI该Scale什么？通吃12大领域，物理仿真的「大一统-64322c.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-28/jiqizhixin-物理AI该Scale什么？通吃12大领域，物理仿真的「大一统-64322c.md"
+    },
+    {
+      "id": "1eb4b7be2329",
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-28T11:59:39+08:00",
+      "published_date": "2026-12-28",
+      "url": "https://www.qbitai.com/2026/12/519893.html",
+      "path": "data/news/2026-12-28/qbitai-360首次起底“打金”攻击，发布金融行业专项AI安全防护方案-1eb4b7.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-28/qbitai-360首次起底“打金”攻击，发布金融行业专项AI安全防护方案-1eb4b7.md"
+    },
+    {
+      "id": "96d68aab9dbc",
+      "title": "2027 AI进化峰会圆满落幕，前沿创新力量汇聚张江AI创新小镇",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-28T11:25:00+08:00",
+      "published_date": "2026-12-28",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-28-5",
+      "path": "data/news/2026-12-28/jiqizhixin-2027-AI进化峰会圆满落幕，前沿创新力量汇聚张江AI创新-96d68a.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-28/jiqizhixin-2027-AI进化峰会圆满落幕，前沿创新力量汇聚张江AI创新-96d68a.md"
+    },
+    {
+      "id": "e4d5f68d7cfe",
+      "title": "原方智能发布「Rehearsal」框架，将世界模型中的具身强化学习推向Scaling时刻",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-28T11:01:00+08:00",
+      "published_date": "2026-12-28",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-28-4",
+      "path": "data/news/2026-12-28/jiqizhixin-原方智能发布「Rehearsal」框架，将世界模型中的具身强-e4d5f6.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-28/jiqizhixin-原方智能发布「Rehearsal」框架，将世界模型中的具身强-e4d5f6.md"
+    },
+    {
+      "id": "0afbe81ea15b",
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-28T10:58:09+08:00",
+      "published_date": "2026-12-28",
+      "url": "https://www.qbitai.com/2026/12/519889.html",
+      "path": "data/news/2026-12-28/qbitai-20%任务吃掉80%Token预算！大模型算账指南来了-0afbe8.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-28/qbitai-20%任务吃掉80%Token预算！大模型算账指南来了-0afbe8.md"
+    },
+    {
+      "id": "0e38003547b2",
+      "title": "机器人预演三维轨迹！上交大等提出M-WAM，单张4090上81毫秒生成动作",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-28T10:48:00+08:00",
+      "published_date": "2026-12-28",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-28-3",
+      "path": "data/news/2026-12-28/jiqizhixin-机器人预演三维轨迹！上交大等提出M-WAM，单张4090上8-0e3800.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-28/jiqizhixin-机器人预演三维轨迹！上交大等提出M-WAM，单张4090上8-0e3800.md"
+    },
+    {
+      "id": "5431992a7ff4",
+      "title": "CMU @ ICLR'27 | AI已经会做研究了，但它有研究品味吗？",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-28T09:06:00+08:00",
+      "published_date": "2026-12-28",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-28-2",
+      "path": "data/news/2026-12-28/jiqizhixin-CMU-@-ICLR'27-AI已经会做研究了，但它有研究品-543199.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-28/jiqizhixin-CMU-@-ICLR'27-AI已经会做研究了，但它有研究品-543199.md"
+    },
+    {
+      "id": "be0a035bd150",
+      "title": "突发！谷歌发出警告，禁止用Gemini破解密码系统",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-28T08:55:00+08:00",
+      "published_date": "2026-12-28",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-28",
+      "path": "data/news/2026-12-28/jiqizhixin-突发！谷歌发出警告，禁止用Gemini破解密码系统-be0a03.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-28/jiqizhixin-突发！谷歌发出警告，禁止用Gemini破解密码系统-be0a03.md"
+    },
+    {
+      "id": "a2b15a690ec8",
+      "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-28T08:37:34+08:00",
+      "published_date": "2026-12-28",
+      "url": "https://www.qbitai.com/2026/12/519877.html",
+      "path": "data/news/2026-12-28/qbitai-OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明-a2b15a.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-28/qbitai-OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明-a2b15a.md"
+    },
+    {
       "id": "75a58076b384",
       "title": "2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁",
       "source_id": "jiqizhixin",
@@ -67,6 +244,50 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-27-9",
       "path": "data/news/2026-12-27/jiqizhixin-2027-AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁-75a580.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/jiqizhixin-2027-AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁-75a580.md"
+    },
+    {
+      "id": "788dda9655bb",
+      "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-27T19:16:52+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.qbitai.com/2026/12/519851.html",
+      "path": "data/news/2026-12-27/qbitai-给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么-788dda.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/qbitai-给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么-788dda.md"
+    },
+    {
+      "id": "aec98939348d",
+      "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-27T19:06:33+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.qbitai.com/2026/12/519825.html",
+      "path": "data/news/2026-12-27/qbitai-谷歌70条AI使用技巧火了！有人靠一招年省2800元-aec989.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/qbitai-谷歌70条AI使用技巧火了！有人靠一招年省2800元-aec989.md"
+    },
+    {
+      "id": "5343d27a89f3",
+      "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-27T19:05:09+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.qbitai.com/2026/12/519838.html",
+      "path": "data/news/2026-12-27/qbitai-中国药企正在探索的肾病方向，被Claude科研猜想曝光了-5343d2.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/qbitai-中国药企正在探索的肾病方向，被Claude科研猜想曝光了-5343d2.md"
+    },
+    {
+      "id": "90e3f69be73f",
+      "title": "刚刚，AI解决马桶水溅屁股难题",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-27T18:55:06+08:00",
+      "published_date": "2026-12-27",
+      "url": "https://www.qbitai.com/2026/12/519809.html",
+      "path": "data/news/2026-12-27/qbitai-刚刚，AI解决马桶水溅屁股难题-90e3f6.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-27/qbitai-刚刚，AI解决马桶水溅屁股难题-90e3f6.md"
     },
     {
       "id": "20603ff1ba4d",
