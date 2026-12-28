@@ -1,12 +1,15 @@
+2026-12-28/qbitai-突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答-44d612.md
 2026-12-28/qbitai-openJiuwen-JiuwenRouter拿下模型路由双-ed6f12.md
 2026-12-28/qbitai-OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明-a2b15a.md
 2026-12-28/qbitai-MiniMax公开AI管家Bunny底层架构，一个窗口统筹2-256f11.md
 2026-12-28/qbitai-360首次起底“打金”攻击，发布金融行业专项AI安全防护方案-1eb4b7.md
 2026-12-28/qbitai-20%任务吃掉80%Token预算！大模型算账指南来了-0afbe8.md
+2026-12-28/jiqizhixin-零标注、零训练、零微调：TabXLLM让大语言模型直接上手预-2f02ee.md
 2026-12-28/jiqizhixin-突发！谷歌发出警告，禁止用Gemini破解密码系统-be0a03.md
 2026-12-28/jiqizhixin-物理AI该Scale什么？通吃12大领域，物理仿真的「大一统-64322c.md
 2026-12-28/jiqizhixin-海外媒体热议中国多尺度物理仿真平台，厘清智能白皮书引发全球关-a55ff0.md
 2026-12-28/jiqizhixin-机器人预演三维轨迹！上交大等提出M-WAM，单张4090上8-0e3800.md
+2026-12-28/jiqizhixin-大模型吞掉具身？先过实时作业关！中国公司开源5B模型迎战As-b107f0.md
 2026-12-28/jiqizhixin-原方智能发布「Rehearsal」框架，将世界模型中的具身强-e4d5f6.md
 2026-12-28/jiqizhixin-一道悬而未决近-40-年的几何难题，中科大团队用多-Agen-36a980.md
 2026-12-28/jiqizhixin-Mistral宣布成立科研团队Discovery，瞄准AI驱-2f78dc.md
