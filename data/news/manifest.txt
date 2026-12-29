@@ -1,6 +1,11 @@
+2026-12-29/qbitai-视频模型新源神来了！Sand.ai开源MAGI-2，放出全套-f221a9.md
+2026-12-29/qbitai-用iPhone直接开发App，OpenAI新功能把Mac省了-739ad0.md
+2026-12-29/qbitai-RoboScience机器科学发布Dodopod咚咚包：人人-a30b0b.md
+2026-12-29/qbitai-DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为-1cccb1.md
 2026-12-29/jiqizhixin-都在担心国模掉队，一款Flash却杀回全球前端编程前五-fd55f9.md
 2026-12-29/jiqizhixin-耶鲁大学等提出医疗基础模型ReClaim，用1.18亿人的理-bc0858.md
 2026-12-29/jiqizhixin-突发！Claude被扒出暗中扫描用户电脑，Anthropic-65ef22.md
+2026-12-29/jiqizhixin-灵光事务托管量突破-1000-万，个人AI助理从对话走向持续-7c3d61.md
 2026-12-29/jiqizhixin-机器人需要每一步都「想象」未来吗？KIWI让世界模型带来的额-ee7ca3.md
 2026-12-29/jiqizhixin-多模态连续流走出潜空间，中科大等提出原生像素空间的统一连续流-da7de9.md
 2026-12-29/jiqizhixin-告别Xcode？OpenAI在iPhone上接管你的App开-44e3b0.md
@@ -8,7 +13,11 @@
 2026-12-29/jiqizhixin-《流浪地球3》又见合肥机器人，现实中这家企业订单已排到明年二-1733bc.md
 2026-12-29/jiqizhixin-AlphaFold2共同作者再度炮轰Anthropic！实验-33b7fd.md
 2026-12-29/jiqizhixin-600个模拟市场，11个大模型全员负分！SimMarketB-827e35.md
+2026-12-29/jiqizhixin-365字节代码！OpenAI翁家翌用6.3-Astra搞定机-011801.md
 2026-12-28/qbitai-突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答-44d612.md
+2026-12-28/qbitai-国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布-ba9b04.md
+2026-12-28/qbitai-刚刚，中国第一家年销百万的新势力诞生了-fdf9cd.md
+2026-12-28/qbitai-全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真-f87f0b.md
 2026-12-28/qbitai-openJiuwen-JiuwenRouter拿下模型路由双-ed6f12.md
 2026-12-28/qbitai-OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明-a2b15a.md
 2026-12-28/qbitai-MiniMax公开AI管家Bunny底层架构，一个窗口统筹2-256f11.md
