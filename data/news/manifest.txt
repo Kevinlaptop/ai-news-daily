@@ -1,3 +1,13 @@
+2026-12-29/jiqizhixin-都在担心国模掉队，一款Flash却杀回全球前端编程前五-fd55f9.md
+2026-12-29/jiqizhixin-耶鲁大学等提出医疗基础模型ReClaim，用1.18亿人的理-bc0858.md
+2026-12-29/jiqizhixin-突发！Claude被扒出暗中扫描用户电脑，Anthropic-65ef22.md
+2026-12-29/jiqizhixin-机器人需要每一步都「想象」未来吗？KIWI让世界模型带来的额-ee7ca3.md
+2026-12-29/jiqizhixin-多模态连续流走出潜空间，中科大等提出原生像素空间的统一连续流-da7de9.md
+2026-12-29/jiqizhixin-告别Xcode？OpenAI在iPhone上接管你的App开-44e3b0.md
+2026-12-29/jiqizhixin-中科量枢开源-QhubSim-lite｜速度超越IBM-Qi-897210.md
+2026-12-29/jiqizhixin-《流浪地球3》又见合肥机器人，现实中这家企业订单已排到明年二-1733bc.md
+2026-12-29/jiqizhixin-AlphaFold2共同作者再度炮轰Anthropic！实验-33b7fd.md
+2026-12-29/jiqizhixin-600个模拟市场，11个大模型全员负分！SimMarketB-827e35.md
 2026-12-28/qbitai-突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答-44d612.md
 2026-12-28/qbitai-openJiuwen-JiuwenRouter拿下模型路由双-ed6f12.md
 2026-12-28/qbitai-OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明-a2b15a.md
