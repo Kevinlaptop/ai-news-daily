@@ -1,13 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T20:41:16+00:00",
-  "article_count": 658,
+  "generated_at": "2026-12-30T07:44:39+00:00",
+  "article_count": 668,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
   },
   "counts_by_date": {
+    "2026-12-30": 10,
     "2026-12-29": 16,
     "2026-12-28": 22,
     "2026-12-27": 17,
@@ -43,7 +44,7 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 390,
+    "jiqizhixin": 400,
     "qbitai": 268
   },
   "sources": [
@@ -59,6 +60,116 @@
     }
   ],
   "articles": [
+    {
+      "id": "a1bc6e0175b8",
+      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-30T15:42:00+08:00",
+      "published_date": "2026-12-30",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-30-10",
+      "path": "data/news/2026-12-30/jiqizhixin-小米发布Xiaomi-Robotics-2，走向真实世界的通-a1bc6e.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-30/jiqizhixin-小米发布Xiaomi-Robotics-2，走向真实世界的通-a1bc6e.md"
+    },
+    {
+      "id": "2025c25304d7",
+      "title": "向实·智行致远——「AI中国」机器之心2026年度榜单正式揭晓",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-30T14:55:00+08:00",
+      "published_date": "2026-12-30",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-30-9",
+      "path": "data/news/2026-12-30/jiqizhixin-向实·智行致远——「AI中国」机器之心2026年度榜单正式揭-2025c2.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-30/jiqizhixin-向实·智行致远——「AI中国」机器之心2026年度榜单正式揭-2025c2.md"
+    },
+    {
+      "id": "6cd510d88758",
+      "title": "Antaeus用实验数据学习蛋白质模拟，超越并反向修正训练力场",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-30T14:06:00+08:00",
+      "published_date": "2026-12-30",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-30-8",
+      "path": "data/news/2026-12-30/jiqizhixin-Antaeus用实验数据学习蛋白质模拟，超越并反向修正训练力-6cd510.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-30/jiqizhixin-Antaeus用实验数据学习蛋白质模拟，超越并反向修正训练力-6cd510.md"
+    },
+    {
+      "id": "c5b290907fb7",
+      "title": "3DGS后处理时代终结！浙大、ETH、微软联手，0.57秒照片直出可仿真3D网格，提速249倍",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-30T14:01:00+08:00",
+      "published_date": "2026-12-30",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-30-7",
+      "path": "data/news/2026-12-30/jiqizhixin-3DGS后处理时代终结！浙大、ETH、微软联手，0.57秒照-c5b290.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-30/jiqizhixin-3DGS后处理时代终结！浙大、ETH、微软联手，0.57秒照-c5b290.md"
+    },
+    {
+      "id": "bf74bd0aaf87",
+      "title": "「为什么Anthropic是一家糟糕的公司？」一篇长文引爆开发者社区",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-30T13:57:00+08:00",
+      "published_date": "2026-12-30",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-30-6",
+      "path": "data/news/2026-12-30/jiqizhixin-「为什么Anthropic是一家糟糕的公司？」一篇长文引爆开-bf74bd.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-30/jiqizhixin-「为什么Anthropic是一家糟糕的公司？」一篇长文引爆开-bf74bd.md"
+    },
+    {
+      "id": "acd590d22926",
+      "title": "MAGI-2正式开源，全球开发者有了新的前沿视频模型",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-30T13:52:00+08:00",
+      "published_date": "2026-12-30",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-30-5",
+      "path": "data/news/2026-12-30/jiqizhixin-MAGI-2正式开源，全球开发者有了新的前沿视频模型-acd590.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-30/jiqizhixin-MAGI-2正式开源，全球开发者有了新的前沿视频模型-acd590.md"
+    },
+    {
+      "id": "39b47e4076f1",
+      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-30T11:42:00+08:00",
+      "published_date": "2026-12-30",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-30-4",
+      "path": "data/news/2026-12-30/jiqizhixin-B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、-39b47e.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-30/jiqizhixin-B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、-39b47e.md"
+    },
+    {
+      "id": "8f312686cf7e",
+      "title": "一家登上《柳叶刀》的 CAR-NK 企业，获得三家合肥基金投资",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-30T10:39:00+08:00",
+      "published_date": "2026-12-30",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-30-3",
+      "path": "data/news/2026-12-30/jiqizhixin-一家登上《柳叶刀》的-CAR-NK-企业，获得三家合肥基金投-8f3126.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-30/jiqizhixin-一家登上《柳叶刀》的-CAR-NK-企业，获得三家合肥基金投-8f3126.md"
+    },
+    {
+      "id": "225ef21d66f9",
+      "title": "一个模型跨模态、跨物种解码大脑：清华提出通用大脑基础模型NeuroPlato",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-30T10:35:00+08:00",
+      "published_date": "2026-12-30",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-30-2",
+      "path": "data/news/2026-12-30/jiqizhixin-一个模型跨模态、跨物种解码大脑：清华提出通用大脑基础模型Ne-225ef2.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-30/jiqizhixin-一个模型跨模态、跨物种解码大脑：清华提出通用大脑基础模型Ne-225ef2.md"
+    },
+    {
+      "id": "18b821e40ac5",
+      "title": "突发！谷歌两款Gemini 4模型代码遭黑客窃取，权重去向成谜",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-30T10:29:00+08:00",
+      "published_date": "2026-12-30",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-30",
+      "path": "data/news/2026-12-30/jiqizhixin-突发！谷歌两款Gemini-4模型代码遭黑客窃取，权重去向成-18b821.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-30/jiqizhixin-突发！谷歌两款Gemini-4模型代码遭黑客窃取，权重去向成-18b821.md"
+    },
     {
       "id": "0118016011be",
       "title": "365字节代码！OpenAI翁家翌用6.3 Astra搞定机器人转笔",
