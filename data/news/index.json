@@ -1,14 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T07:48:02+00:00",
-  "article_count": 690,
+  "generated_at": "2026-12-31T20:28:28+00:00",
+  "article_count": 696,
   "date_range": {
     "from": "2026-11-27",
     "to": "2026-12-31"
   },
   "counts_by_date": {
-    "2026-12-31": 8,
+    "2026-12-31": 14,
     "2026-12-30": 21,
     "2026-12-29": 19,
     "2026-12-28": 22,
@@ -45,7 +45,7 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 410,
+    "jiqizhixin": 416,
     "qbitai": 280
   },
   "sources": [
@@ -61,6 +61,72 @@
     }
   ],
   "articles": [
+    {
+      "id": "43833a7cc3c6",
+      "title": "AI制药公司开始「卖token」，MIT初创Boltz跑通第一程",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-31T19:52:00+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31-12",
+      "path": "data/news/2026-12-31/jiqizhixin-AI制药公司开始「卖token」，MIT初创Boltz跑通第-43833a.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/jiqizhixin-AI制药公司开始「卖token」，MIT初创Boltz跑通第-43833a.md"
+    },
+    {
+      "id": "f6831f442445",
+      "title": "AI独立做材料研究，GPT 6.3 Astra通过率仅37.5%！ 清华电子系、诺奖得主团队、上海AI实验室联袂发布材料领域前沿科学评测基准MatterBench",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-31T18:58:00+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31-11",
+      "path": "data/news/2026-12-31/jiqizhixin-AI独立做材料研究，GPT-6.3-Astra通过率仅37.-f6831f.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/jiqizhixin-AI独立做材料研究，GPT-6.3-Astra通过率仅37.-f6831f.md"
+    },
+    {
+      "id": "fbe4cb5da2ea",
+      "title": "潜空间编程来了！Astra 6.3直接改MiniMax-H3推理态，效果炸裂",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-31T18:53:00+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31-10",
+      "path": "data/news/2026-12-31/jiqizhixin-潜空间编程来了！Astra-6.3直接改MiniMax-H3-fbe4cb.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/jiqizhixin-潜空间编程来了！Astra-6.3直接改MiniMax-H3-fbe4cb.md"
+    },
+    {
+      "id": "5f43e405d752",
+      "title": "Meta蔡志鹏新作Robot Learning with Text（RoLT）：VLA时代正式结束",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-31T16:55:00+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31-9",
+      "path": "data/news/2026-12-31/jiqizhixin-Meta蔡志鹏新作Robot-Learning-with-T-5f43e4.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/jiqizhixin-Meta蔡志鹏新作Robot-Learning-with-T-5f43e4.md"
+    },
+    {
+      "id": "9d0614a132f2",
+      "title": "Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-31T16:51:00+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31-8",
+      "path": "data/news/2026-12-31/jiqizhixin-Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时-9d0614.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/jiqizhixin-Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时-9d0614.md"
+    },
+    {
+      "id": "03681cc460ed",
+      "title": "灵巧手真进厂造自己了！我们去车间看了看",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-31T16:44:00+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31-7",
+      "path": "data/news/2026-12-31/jiqizhixin-灵巧手真进厂造自己了！我们去车间看了看-03681c.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/jiqizhixin-灵巧手真进厂造自己了！我们去车间看了看-03681c.md"
+    },
     {
       "id": "0c745514de21",
       "title": "Anthropic为「降智」煞费苦心，北大团队却找到了「无损」防蒸馏的方法",
