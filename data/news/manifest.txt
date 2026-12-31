@@ -1,3 +1,11 @@
+2026-12-31/qbitai-威云创达Day-0支持Sand.ai新一代模型MAGI-2本-0a42cc.md
+2026-12-31/qbitai-200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模-e065e7.md
+2026-12-31/jiqizhixin-直播预约-新起点——国产算力爆发前夜，AI研究将如何改变？-9185ca.md
+2026-12-31/jiqizhixin-提速2.23倍、Token狂省56%！GeneLoop效率自-2db8b5.md
+2026-12-31/jiqizhixin-开源第一！清华Nature封面团队发布XeeAGI时空稀疏视-68f6f6.md
+2026-12-31/jiqizhixin-不止「最牛风投城市」，2026-年合肥的科技产业发生了哪些变-460230.md
+2026-12-31/jiqizhixin-Manifold-AI流形空间获超-3-亿元A1轮融资，构建-711d7a.md
+2026-12-31/jiqizhixin-Anthropic为「降智」煞费苦心，北大团队却找到了「无损-0c7455.md
 2026-12-30/qbitai-高德发布具身仿真平台ABot-Sim-0，打通具身仿真训练全-be4387.md
 2026-12-30/qbitai-阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶-caf683.md
 2026-12-30/qbitai-这款空间相机抢先打入硅谷供应链，数据荒有解了！-976fc6.md

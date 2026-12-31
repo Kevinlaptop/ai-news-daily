@@ -1,13 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T20:07:50+00:00",
-  "article_count": 682,
+  "generated_at": "2026-12-31T07:48:02+00:00",
+  "article_count": 690,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
   },
   "counts_by_date": {
+    "2026-12-31": 8,
     "2026-12-30": 21,
     "2026-12-29": 19,
     "2026-12-28": 22,
@@ -44,8 +45,8 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "qbitai": 278,
-    "jiqizhixin": 404
+    "jiqizhixin": 410,
+    "qbitai": 280
   },
   "sources": [
     {
@@ -60,6 +61,94 @@
     }
   ],
   "articles": [
+    {
+      "id": "0c745514de21",
+      "title": "Anthropic为「降智」煞费苦心，北大团队却找到了「无损」防蒸馏的方法",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-31T12:42:00+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31-6",
+      "path": "data/news/2026-12-31/jiqizhixin-Anthropic为「降智」煞费苦心，北大团队却找到了「无损-0c7455.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/jiqizhixin-Anthropic为「降智」煞费苦心，北大团队却找到了「无损-0c7455.md"
+    },
+    {
+      "id": "2db8b5812f69",
+      "title": "提速2.23倍、Token狂省56%！GeneLoop效率自进化让智能体越用越省",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-31T12:38:00+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31-5",
+      "path": "data/news/2026-12-31/jiqizhixin-提速2.23倍、Token狂省56%！GeneLoop效率自-2db8b5.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/jiqizhixin-提速2.23倍、Token狂省56%！GeneLoop效率自-2db8b5.md"
+    },
+    {
+      "id": "e065e7e5da11",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-31T11:41:23+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "path": "data/news/2026-12-31/qbitai-200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模-e065e7.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/qbitai-200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模-e065e7.md"
+    },
+    {
+      "id": "711d7a6e2aaa",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-31T11:33:00+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31-4",
+      "path": "data/news/2026-12-31/jiqizhixin-Manifold-AI流形空间获超-3-亿元A1轮融资，构建-711d7a.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/jiqizhixin-Manifold-AI流形空间获超-3-亿元A1轮融资，构建-711d7a.md"
+    },
+    {
+      "id": "4602304f2cc1",
+      "title": "不止「最牛风投城市」，2026 年合肥的科技产业发生了哪些变化？",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-31T11:23:00+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31-3",
+      "path": "data/news/2026-12-31/jiqizhixin-不止「最牛风投城市」，2026-年合肥的科技产业发生了哪些变-460230.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/jiqizhixin-不止「最牛风投城市」，2026-年合肥的科技产业发生了哪些变-460230.md"
+    },
+    {
+      "id": "9185ca61130e",
+      "title": "直播预约 | 新起点——国产算力爆发前夜，AI研究将如何改变？",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-31T11:20:00+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31-2",
+      "path": "data/news/2026-12-31/jiqizhixin-直播预约-新起点——国产算力爆发前夜，AI研究将如何改变？-9185ca.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/jiqizhixin-直播预约-新起点——国产算力爆发前夜，AI研究将如何改变？-9185ca.md"
+    },
+    {
+      "id": "0a42cc02acf1",
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-31T11:16:53+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.qbitai.com/2026/12/520260.html",
+      "path": "data/news/2026-12-31/qbitai-威云创达Day-0支持Sand.ai新一代模型MAGI-2本-0a42cc.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/qbitai-威云创达Day-0支持Sand.ai新一代模型MAGI-2本-0a42cc.md"
+    },
+    {
+      "id": "68f6f67cc25c",
+      "title": "开源第一！清华Nature封面团队发布XeeAGI时空稀疏视觉大模型",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2026-12-31T11:15:00+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31",
+      "path": "data/news/2026-12-31/jiqizhixin-开源第一！清华Nature封面团队发布XeeAGI时空稀疏视-68f6f6.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/jiqizhixin-开源第一！清华Nature封面团队发布XeeAGI时空稀疏视-68f6f6.md"
+    },
     {
       "id": "976fc64d2cce",
       "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
