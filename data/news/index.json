@@ -1,13 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T07:58:44+00:00",
-  "article_count": 703,
+  "generated_at": "2027-01-01T20:44:19+00:00",
+  "article_count": 713,
   "date_range": {
     "from": "2026-11-27",
-    "to": "2026-12-31"
+    "to": "2027-01-01"
   },
   "counts_by_date": {
+    "2027-01-01": 10,
     "2026-12-31": 21,
     "2026-12-30": 21,
     "2026-12-29": 19,
@@ -45,7 +46,7 @@
     "2026-11-27": 1
   },
   "counts_by_source": {
-    "jiqizhixin": 416,
+    "jiqizhixin": 426,
     "qbitai": 287
   },
   "sources": [
@@ -61,6 +62,116 @@
     }
   ],
   "articles": [
+    {
+      "id": "7e7241b61178",
+      "title": "清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2027-01-01T23:57:00+08:00",
+      "published_date": "2027-01-01",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-01-10",
+      "path": "data/news/2027-01-01/jiqizhixin-清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？-7e7241.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2027-01-01/jiqizhixin-清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？-7e7241.md"
+    },
+    {
+      "id": "ea14d8080313",
+      "title": "多智能体只能拿钱换时间？SMAT让人人当组织者，更强更省",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2027-01-01T23:54:00+08:00",
+      "published_date": "2027-01-01",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-01-9",
+      "path": "data/news/2027-01-01/jiqizhixin-多智能体只能拿钱换时间？SMAT让人人当组织者，更强更省-ea14d8.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2027-01-01/jiqizhixin-多智能体只能拿钱换时间？SMAT让人人当组织者，更强更省-ea14d8.md"
+    },
+    {
+      "id": "5013c882e0df",
+      "title": "Anthropic管得有多严！Karpathy被曝不敢聊开源，Adam发明者险遭解雇",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2027-01-01T23:48:00+08:00",
+      "published_date": "2027-01-01",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-01-8",
+      "path": "data/news/2027-01-01/jiqizhixin-Anthropic管得有多严！Karpathy被曝不敢聊开源-5013c8.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2027-01-01/jiqizhixin-Anthropic管得有多严！Karpathy被曝不敢聊开源-5013c8.md"
+    },
+    {
+      "id": "373b915d3d98",
+      "title": "让世界模型做「思想实验」，约11小时仿真数据能教会AI多少物理？",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2027-01-01T23:42:00+08:00",
+      "published_date": "2027-01-01",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-01-7",
+      "path": "data/news/2027-01-01/jiqizhixin-让世界模型做「思想实验」，约11小时仿真数据能教会AI多少物-373b91.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2027-01-01/jiqizhixin-让世界模型做「思想实验」，约11小时仿真数据能教会AI多少物-373b91.md"
+    },
+    {
+      "id": "3f5543727ae6",
+      "title": "跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo打脸",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2027-01-01T23:37:00+08:00",
+      "published_date": "2027-01-01",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-01-6",
+      "path": "data/news/2027-01-01/jiqizhixin-跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo-3f5543.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2027-01-01/jiqizhixin-跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo-3f5543.md"
+    },
+    {
+      "id": "4891f2d5e3bb",
+      "title": "Nature Scientific Data｜移动网络数据「求而不得」？清华、北邮团队基于生成式AI发布40城蜂窝网络数据集",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2027-01-01T23:31:00+08:00",
+      "published_date": "2027-01-01",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-01-5",
+      "path": "data/news/2027-01-01/jiqizhixin-Nature-Scientific-Data｜移动网络数据「-4891f2.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2027-01-01/jiqizhixin-Nature-Scientific-Data｜移动网络数据「-4891f2.md"
+    },
+    {
+      "id": "f901acd647a7",
+      "title": "OpenAI连发55篇论文，神秘AI挑战霍金赌局",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2027-01-01T23:28:00+08:00",
+      "published_date": "2027-01-01",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-01-4",
+      "path": "data/news/2027-01-01/jiqizhixin-OpenAI连发55篇论文，神秘AI挑战霍金赌局-f901ac.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2027-01-01/jiqizhixin-OpenAI连发55篇论文，神秘AI挑战霍金赌局-f901ac.md"
+    },
+    {
+      "id": "ebfd0d9fe77c",
+      "title": "OpenAI刚用Skydive和GPT-Ada点燃机器人圈，我们开源了一套9B完整的Robot-Use Agent方案",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2027-01-01T23:23:00+08:00",
+      "published_date": "2027-01-01",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-01-3",
+      "path": "data/news/2027-01-01/jiqizhixin-OpenAI刚用Skydive和GPT-Ada点燃机器人圈，-ebfd0d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2027-01-01/jiqizhixin-OpenAI刚用Skydive和GPT-Ada点燃机器人圈，-ebfd0d.md"
+    },
+    {
+      "id": "390e25e6a996",
+      "title": "刚刚，马斯克发布Grok 5，22万张GPU训练11天",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2027-01-01T23:16:00+08:00",
+      "published_date": "2027-01-01",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-01-2",
+      "path": "data/news/2027-01-01/jiqizhixin-刚刚，马斯克发布Grok-5，22万张GPU训练11天-390e25.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2027-01-01/jiqizhixin-刚刚，马斯克发布Grok-5，22万张GPU训练11天-390e25.md"
+    },
+    {
+      "id": "80223fc59b5a",
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "source_id": "jiqizhixin",
+      "source_name": "机器之心",
+      "published_at": "2027-01-01T22:06:00+08:00",
+      "published_date": "2027-01-01",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-01",
+      "path": "data/news/2027-01-01/jiqizhixin-爱思科技发布Agnes-3.1系列大模型，全面提升3D建模、-80223f.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2027-01-01/jiqizhixin-爱思科技发布Agnes-3.1系列大模型，全面提升3D建模、-80223f.md"
+    },
     {
       "id": "43833a7cc3c6",
       "title": "AI制药公司开始「卖token」，MIT初创Boltz跑通第一程",

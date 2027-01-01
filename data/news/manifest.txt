@@ -1,3 +1,13 @@
+2027-01-01/jiqizhixin-跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo-3f5543.md
+2027-01-01/jiqizhixin-让世界模型做「思想实验」，约11小时仿真数据能教会AI多少物-373b91.md
+2027-01-01/jiqizhixin-爱思科技发布Agnes-3.1系列大模型，全面提升3D建模、-80223f.md
+2027-01-01/jiqizhixin-清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？-7e7241.md
+2027-01-01/jiqizhixin-多智能体只能拿钱换时间？SMAT让人人当组织者，更强更省-ea14d8.md
+2027-01-01/jiqizhixin-刚刚，马斯克发布Grok-5，22万张GPU训练11天-390e25.md
+2027-01-01/jiqizhixin-OpenAI连发55篇论文，神秘AI挑战霍金赌局-f901ac.md
+2027-01-01/jiqizhixin-OpenAI刚用Skydive和GPT-Ada点燃机器人圈，-ebfd0d.md
+2027-01-01/jiqizhixin-Nature-Scientific-Data｜移动网络数据「-4891f2.md
+2027-01-01/jiqizhixin-Anthropic管得有多严！Karpathy被曝不敢聊开源-5013c8.md
 2026-12-31/qbitai-马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗-689ab2.md
 2026-12-31/qbitai-这年头具身大模型的就业面，属实有点广了啊…-11d6f4.md
 2026-12-31/qbitai-清华三兄弟：Skydive还需要更本质的创新-5e81ff.md
