@@ -1,14 +1,14 @@
 {
   "schema": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/schema/news-index.schema.json",
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T20:28:28+00:00",
-  "article_count": 696,
+  "generated_at": "2027-01-01T07:58:44+00:00",
+  "article_count": 703,
   "date_range": {
     "from": "2026-11-27",
     "to": "2026-12-31"
   },
   "counts_by_date": {
-    "2026-12-31": 14,
+    "2026-12-31": 21,
     "2026-12-30": 21,
     "2026-12-29": 19,
     "2026-12-28": 22,
@@ -46,7 +46,7 @@
   },
   "counts_by_source": {
     "jiqizhixin": 416,
-    "qbitai": 280
+    "qbitai": 287
   },
   "sources": [
     {
@@ -126,6 +126,83 @@
       "url": "https://www.jiqizhixin.com/articles/2026-12-31-7",
       "path": "data/news/2026-12-31/jiqizhixin-灵巧手真进厂造自己了！我们去车间看了看-03681c.md",
       "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/jiqizhixin-灵巧手真进厂造自己了！我们去车间看了看-03681c.md"
+    },
+    {
+      "id": "11d6f47d7014",
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-31T16:16:03+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "path": "data/news/2026-12-31/qbitai-这年头具身大模型的就业面，属实有点广了啊…-11d6f4.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/qbitai-这年头具身大模型的就业面，属实有点广了啊…-11d6f4.md"
+    },
+    {
+      "id": "ffeff0e4ff82",
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-31T16:08:17+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.qbitai.com/2026/12/520409.html",
+      "path": "data/news/2026-12-31/qbitai-亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被-ffeff0.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/qbitai-亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被-ffeff0.md"
+    },
+    {
+      "id": "689ab220c484",
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-31T15:51:19+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.qbitai.com/2026/12/520392.html",
+      "path": "data/news/2026-12-31/qbitai-马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗-689ab2.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/qbitai-马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗-689ab2.md"
+    },
+    {
+      "id": "5e81ffb2469b",
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-31T15:40:32+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.qbitai.com/2026/12/520348.html",
+      "path": "data/news/2026-12-31/qbitai-清华三兄弟：Skydive还需要更本质的创新-5e81ff.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/qbitai-清华三兄弟：Skydive还需要更本质的创新-5e81ff.md"
+    },
+    {
+      "id": "22de9d3e45cd",
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-31T14:30:02+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.qbitai.com/2026/12/520322.html",
+      "path": "data/news/2026-12-31/qbitai-全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！-22de9d.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/qbitai-全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！-22de9d.md"
+    },
+    {
+      "id": "afc811269d6a",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-31T13:28:39+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.qbitai.com/2026/12/520317.html",
+      "path": "data/news/2026-12-31/qbitai-Manifold-AI流形空间获超-3-亿元A1轮融资，构建-afc811.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/qbitai-Manifold-AI流形空间获超-3-亿元A1轮融资，构建-afc811.md"
+    },
+    {
+      "id": "2cba09c1474f",
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "published_at": "2026-12-31T13:21:39+08:00",
+      "published_date": "2026-12-31",
+      "url": "https://www.qbitai.com/2026/12/520306.html",
+      "path": "data/news/2026-12-31/qbitai-国际双榜-SOTA！百曜科技发布-RSI-生命科学研发智能体-2cba09.md",
+      "raw_url": "https://raw.githubusercontent.com/Kevinlaptop/ai-news-daily/main/data/news/2026-12-31/qbitai-国际双榜-SOTA！百曜科技发布-RSI-生命科学研发智能体-2cba09.md"
     },
     {
       "id": "0c745514de21",
